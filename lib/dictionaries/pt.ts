@@ -54,8 +54,8 @@ const pt: Dictionary = {
       ariaLabel: "O website de um cliente num telemóvel a receber uma reserva, uma encomenda, uma marcação e uma venda, com um gráfico a subir.",
       items: [
       {
-        name: "Casa Marisa",
-        tagline: "Jantar a partir das 18:00, de terça a domingo",
+        name: "Preia-Mar",
+        tagline: "Peixe & brasa em Vilamoura",
         cta: "Reservar mesa",
         notifTitle: "Nova reserva",
         notifDetail: "Mesa para 4 · Sex 20:00",
@@ -180,7 +180,7 @@ const pt: Dictionary = {
   latestProject: {
     eyebrow: "Projeto mais recente",
     eyebrowPlural: "Projetos recentes",
-    headline: "Trabalho recente, live e a vender.",
+    headline: "Trabalho recente, ao vivo e a vender.",
     sub: "Negócios reais, sites reais, clientes reais — dê uma vista de olhos antes de decidir.",
     visit: "Visitar o site",
     projects: {
@@ -261,7 +261,7 @@ const pt: Dictionary = {
         tagline: "Tudo tratado — incluindo as reservas.",
         features: [
           "Tudo o que está no Mensal Essencial",
-          "Plataforma de reservas incluída: mesas, estadias ou marcações",
+          "Plataforma de reservas incluída: mesas, estadias, marcações ou aulas",
           "Suporte prioritário",
           "Relatório de desempenho trimestral",
         ],
@@ -272,7 +272,7 @@ const pt: Dictionary = {
         features: [
           "Widget de reservas no seu site atual",
           "E-mails de confirmação, lembrete & cancelamento",
-          "Para mesas, estadias ou marcações, cada uma com o seu painel",
+          "Para mesas, estadias, marcações ou aulas, cada uma com o seu painel",
           "Widget & e-mails em PT · EN · DE · FR",
           "Configurado consigo, sem custo por reserva",
         ],
@@ -292,7 +292,7 @@ const pt: Dictionary = {
     items: {
       oneTime: { title: "Construção única", body: "Pague uma vez. O site é seu." },
       monthly: { title: "Parceria mensal", body: "Site, alojamento e manutenção numa mensalidade. Contrato de 12 meses." },
-      platform: { title: "Só a plataforma de reservas", body: "Reservas de mesa, estadias ou marcações no site que já tem." },
+      platform: { title: "Só a plataforma de reservas", body: "Reservas de mesa, estadias, marcações ou aulas no site que já tem." },
     },
     cta: "Ver todos os planos",
   },
@@ -341,7 +341,7 @@ const pt: Dictionary = {
       },
       {
         q: "E quando os meus preços ou a minha oferta mudarem?",
-        a: "Envie-nos a alteração e orçamentamos como uma pequena atualização — em qualquer plano. Alteração pequena, fatura pequena.",
+        a: "Envie-nos a alteração e orçamentamos como uma pequena atualização — em qualquer plano. Alteração pequena, fatura pequena. Num restaurante com a nossa plataforma de reservas, o menu altera-o o próprio no painel, quando quiser.",
       },
       {
         q: "Só trabalham na Suíça e em Portugal?",
@@ -389,7 +389,7 @@ const pt: Dictionary = {
     site: {
       headline: "Um website feito para encher mesas.",
       items: [
-        { title: "Menu, horários e localização", body: "O que o cliente procura primeiro, legível no telemóvel e fácil de manter atualizado." },
+        { title: "Menu, horários e localização", body: "O que o cliente procura primeiro, legível no telemóvel. O menu é gerido por si no painel e o site atualiza-se sozinho em poucos minutos." },
         { title: "Uma única ação clara: reservar mesa", body: "Um botão de reserva em todas as páginas, em vez de um telefone que toca a meio do serviço." },
         { title: "Encontrado por quem está perto", body: "Configuração de SEO local, Google Maps e click-to-call." },
       ],
@@ -403,7 +403,7 @@ const pt: Dictionary = {
     },
     tour: {
       eyebrow: "Experimente",
-      headline: "Viva uma sexta-feira à noite no Casa Marisa.",
+      headline: "Viva uma sexta-feira à noite no Preia-Mar.",
       sub: "Uma cópia a funcionar do widget e do painel, com clientes fictícios. Nada do que fizer aqui fica guardado — explore à vontade.",
       steps: [
         {
@@ -436,9 +436,10 @@ const pt: Dictionary = {
       ],
       back: "Voltar",
       next: ["Ver do lado do restaurante", "Ver no mapa da sala"],
+      demoCta: "Ver o site completo do Preia-Mar",
       restart: "Recomeçar",
-      restaurant: "Casa Marisa",
-      restaurantSub: "Jantar a partir das 18:00, de terça a domingo",
+      restaurant: "Preia-Mar",
+      restaurantSub: "Peixe & brasa em Vilamoura",
       url: "app.tablesfront.com/day",
       widget: {
         title: "Reservar mesa",
@@ -466,11 +467,11 @@ const pt: Dictionary = {
         now: "agora",
         newTag: "Nova",
         guestSubject: "Reserva confirmada",
-        guestBody: "Olá {first}, a sua mesa no Casa Marisa está confirmada.",
+        guestBody: "Olá {first}, a sua mesa no Preia-Mar está confirmada.",
         at: "às",
         cancelLine: "Precisa de cancelar? Use este link.",
         ownerSubject: "Nova reserva",
-        ownerBody: "Nova reserva online para Casa Marisa:",
+        ownerBody: "Nova reserva online para Preia-Mar:",
         ownerManage: "Faça a gestão no seu painel TableFront.",
         otherDay: "Escolheu outro dia: no passo 2 mostramos a sexta-feira, 14 de novembro. Para ver a sua reserva no painel, reserve para Sex 14 nov.",
       },
@@ -560,12 +561,12 @@ const pt: Dictionary = {
           body: "Horário por dia, intervalo entre horários, tempo de permanência e quantos couverts aceita online por horário. As reservas por telefone podem sempre entrar por cima.",
         },
         {
-          title: "É o primeiro a saber",
-          body: "Um e-mail por cada nova reserva online e por cada cancelamento — a equipa nunca é apanhada de surpresa.",
+          title: "O menu, atualizado por si",
+          body: "Secções, pratos e preços, com foto e alergénios por prato, em várias línguas. O site atualiza-se sozinho em poucos minutos.",
         },
         {
-          title: "Quatro línguas, automaticamente",
-          body: "O widget segue a língua do browser do cliente — português, inglês, alemão ou francês — e, se não houver, usa a sua.",
+          title: "No telemóvel, como uma aplicação",
+          body: "O painel instala-se no ecrã principal do iPhone ou do Android e abre em ecrã inteiro. Recebe um e-mail por cada nova reserva e cancelamento.",
         },
       ],
     },
@@ -637,6 +638,7 @@ const pt: Dictionary = {
     linkStory: "A nossa história",
     linkFaq: "FAQ",
     linkPricing: "Preços",
+    linkDemos: "Sites de amostra",
     linkCall: "Agendar chamada",
     linkPrototype: "Protótipo grátis",
     linkLogin: "Entrar nas Reservas",

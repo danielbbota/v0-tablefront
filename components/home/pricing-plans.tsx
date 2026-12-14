@@ -66,7 +66,7 @@ function PlanCard({ plan, dict, lang, index }: { plan: PlanData; dict: PlansDict
  * The six fixed-price packages — the body of the pricing page, the one place
  * the full cards live (the homepage only shows a three-line summary). Two
  * sections, one-time builds then monthly partnerships, so each row of cards
- * fits a laptop screen; the three booking platforms follow underneath.
+ * fits a laptop screen; the four booking platforms follow underneath.
  * Prices follow the CHF/EUR toggle in the navigation (EN/PT default to EUR,
  * DE/FR to CHF).
  */
@@ -77,7 +77,7 @@ export function PricingPlans({
 }: {
   lang: Locale
   dict: PlansDict
-  /** The three booking platforms, linked to the business page that explains each. */
+  /** The four booking platforms, linked to the business page that explains each. */
   platforms: { type: BusinessType; label: string; business: string }[]
 }) {
   const wrap = "mx-auto max-w-[1280px] px-6 lg:px-8"
@@ -111,7 +111,7 @@ export function PricingPlans({
         <div className={wrap}>
           <div className="reveal rounded-lg border border-border bg-surface p-6 md:p-7">
             <p className="font-mono text-label uppercase text-heading">{dict.platformsNote}</p>
-            <ul className="mt-4 grid gap-4 md:grid-cols-3">
+            <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {platforms.map((platform) => (
                 <li key={platform.type}>
                   <Link href={`/${lang}${BUSINESS_PATH[platform.type]}`} className="group block">

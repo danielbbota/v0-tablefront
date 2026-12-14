@@ -4,7 +4,7 @@ import { notFound } from "next/navigation"
 import { isLocale, SITE_URL } from "@/lib/i18n/config"
 import { getDictionary } from "@/lib/i18n/get-dictionary"
 import { languageAlternates, openGraphFor } from "@/lib/seo"
-import { BUSINESS_PATH, BUSINESS_PLANS } from "@/lib/business"
+import { BUSINESS_PATH, BUSINESS_PLANS, demoUrls, type BusinessType } from "@/lib/business"
 import type { BusinessDict } from "@/lib/dictionaries/business.en"
 import { Navigation } from "@/components/site/navigation"
 import { Footer } from "@/components/site/footer"
@@ -18,7 +18,7 @@ import {
   SetupSection,
   SiteSection,
 } from "@/components/business/sections"
-import { AppointmentsIllustration, ShopIllustration, StaysIllustration } from "@/components/business/illustrations"
+import { AppointmentsIllustration, ClassesIllustration, ShopIllustration, StaysIllustration } from "@/components/business/illustrations"
 
 /** The business pages that share this template. Restaurants has its own page (video + interactive tour). */
 export type TemplateBusiness = keyof BusinessDict["pages"]
@@ -43,13 +43,14 @@ export async function businessMetadata(type: TemplateBusiness, params: Params): 
 function illustrationFor(type: TemplateBusiness, pages: BusinessDict["pages"]): ReactNode {
   if (type === "stays") return <StaysIllustration mock={pages.stays.mock} />
   if (type === "beauty") return <AppointmentsIllustration mock={pages.beauty.mock} />
+  if (type === "classes") return <ClassesIllustration mock={pages.classes.mock} />
   return <ShopIllustration mock={pages.shops.mock} />
 }
 
 /**
  * One business, one page, always in the same order: who it is for, what the
- * website does, the platform that comes with it (stays, appointments or the
- * online shop), why direct, how to get it, good to know.
+ * website does, the platform that comes with it (stays, appointments, classes or
+ * the online shop), why direct, how to get it, good to know.
  */
 export async function BusinessPage({ type, params }: { type: TemplateBusiness; params: Params }) {
   const { lang } = await params
@@ -73,6 +74,7 @@ export async function BusinessPage({ type, params }: { type: TemplateBusiness; p
           primaryLabel={common.ctaCall}
           secondary={{ href: `/${lang}#free-prototype`, label: common.ctaPrototype }}
           login={type === "shops" ? undefined : { hint: common.loginHint, cta: common.loginCta }}
+          demos={demoLinks(type, lang, dict.business.demos)}
         />
         <SiteSection eyebrow={common.siteEyebrow} headline={t.site.headline} items={t.site.items} />
         <PlatformSection
@@ -106,4 +108,12 @@ export async function BusinessPage({ type, params }: { type: TemplateBusiness; p
       <Footer lang={lang} dict={dict.footer} business={labels} />
     </>
   )
+}
+
+/** The demo sites for a business, paired with their labels from the dictionary. */
+export function demoLinks(type: BusinessType, lang: string, demos: BusinessDict["demos"]) {
+  const copy = (demos as Partial<Record<BusinessType, { hint: string; links: string[] }>>)[type]
+  if (!copy) return undefined
+  const urls = demoUrls(type, lang)
+  return { hint: copy.hint, links: copy.links.map((label, index) => ({ label, href: urls[index]! })) }
 }

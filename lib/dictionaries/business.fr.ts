@@ -5,6 +5,7 @@ const business: BusinessDict = {
     restaurants: "Restaurants, bars & cafés",
     stays: "Hôtels & hébergements",
     beauty: "Santé & beauté",
+    classes: "Cours & studios",
     shops: "Producteurs & boutiques",
   },
 
@@ -12,6 +13,7 @@ const business: BusinessDict = {
     eyebrow: "Trouvez votre activité",
     headline: "Quel type d'établissement gérez-vous ?",
     sub: "Choisissez le vôtre pour voir le site que nous construisons pour lui, et la plateforme de réservation qui l'accompagne.",
+    demosCta: "Voir les sites de démonstration en action",
     platformLabel: "Inclus",
     cta: "Voir comment ça marche",
     items: {
@@ -26,9 +28,14 @@ const business: BusinessDict = {
         platform: "Réservations de séjour",
       },
       beauty: {
-        examples: "Salons, barbiers, cliniques, studios",
+        examples: "Salons, barbiers, cliniques, esthétique",
         body: "Prestations, équipe et tarifs présentés clairement, avec des rendez-vous en ligne qui remplissent votre agenda pendant que vous êtes avec un client.",
         platform: "Rendez-vous",
+      },
+      classes: {
+        examples: "Pilates, yoga, danse, arts martiaux",
+        body: "Planning, cours et professeurs, avec inscription en ligne à chaque cours et liste d'attente automatique quand il est complet.",
+        platform: "Cours collectifs",
       },
       shops: {
         examples: "Producteurs artisanaux, boutiques, commerces en ligne",
@@ -36,6 +43,14 @@ const business: BusinessDict = {
         platform: "Boutique en ligne",
       },
     },
+  },
+
+  /** The live demo sites (real widget, demo accounts). URLs live in `lib/business.ts`. */
+  demos: {
+    restaurants: { hint: "Faites une réservation test et recevez le vrai e-mail de confirmation :", links: ["Preia-Mar, restaurant de démonstration"] },
+    stays: { hint: "Faites une réservation test et recevez le vrai e-mail de confirmation :", links: ["Monte da Cal, maison de campagne de démonstration"] },
+    beauty: { hint: "Prenez un rendez-vous test et recevez le vrai e-mail de confirmation :", links: ["Salina, salon de démonstration"] },
+    classes: { hint: "Inscrivez-vous à un cours test et recevez le vrai e-mail de confirmation :", links: ["Açoteia, studio de pilates de démonstration"] },
   },
 
   common: {
@@ -116,8 +131,8 @@ const business: BusinessDict = {
             body: "Une confirmation immédiate, un rappel la veille avec votre heure d'arrivée, et un lien pour annuler sans téléphoner. Vous recevez un e-mail à chaque nouvelle réservation et à chaque annulation.",
           },
           {
-            title: "Quatre langues, automatiquement",
-            body: "Le widget et les e-mails suivent la langue de l'hôte : français, anglais, allemand ou portugais.",
+            title: "Sur votre téléphone, comme une application",
+            body: "Le tableau de bord s'installe sur l'écran d'accueil de l'iPhone ou d'Android et s'ouvre en plein écran. Chaque page tient dans l'écran, avec la navigation en bas, à portée de pouce.",
           },
         ],
       },
@@ -197,9 +212,9 @@ const business: BusinessDict = {
       meta: {
         title: "Santé & beauté — Des rendez-vous en ligne sur votre propre site",
         description:
-          "Sites web pour salons, barbiers, cliniques et studios avec TableFront Rendez-vous : vos clients choisissent une prestation, un professionnel et un horaire sur votre site, et votre équipe travaille avec un calendrier du jour.",
+          "Sites web pour salons, barbiers et cliniques avec TableFront Rendez-vous : vos clients choisissent une prestation, un professionnel et un horaire sur votre site, et votre équipe travaille avec un calendrier du jour.",
       },
-      eyebrow: "Salons, barbiers, cliniques & studios",
+      eyebrow: "Salons, barbiers & cliniques",
       headline1: "Un agenda rempli,",
       headline2: "réservé sur votre propre site.",
       sub: "Un site qui présente clairement vos prestations, votre équipe et vos tarifs, et une plateforme de rendez-vous qui permet au client de réserver la bonne personne au bon moment, pendant que vous êtes occupé avec quelqu'un d'autre.",
@@ -252,8 +267,8 @@ const business: BusinessDict = {
             body: "Une confirmation immédiate, un rappel la veille et un lien pour annuler sans téléphoner. Vous recevez un e-mail à chaque nouveau rendez-vous et à chaque annulation.",
           },
           {
-            title: "Quatre langues, automatiquement",
-            body: "Le widget et les e-mails suivent la langue du client : français, anglais, allemand ou portugais.",
+            title: "Sur votre téléphone, comme une application",
+            body: "Le tableau de bord s'installe sur l'écran d'accueil de l'iPhone ou d'Android et s'ouvre en plein écran. Chaque page tient dans l'écran, avec la navigation en bas, à portée de pouce.",
           },
         ],
       },
@@ -325,6 +340,145 @@ const business: BusinessDict = {
         agendaMeta: "9 rendez-vous",
         columns: ["Nora", "Tiago"],
         blocks: ["Coupe & couleur", "Brushing", "Coupe homme", "Barbe", "Couleur"],
+      },
+    },
+
+    classes: {
+      meta: {
+        title: "Cours & studios — Inscriptions en ligne à vos cours, sur votre propre site",
+        description: "Sites web pour studios de pilates et de yoga, écoles de danse et clubs d'arts martiaux avec TableFront Cours : les élèves s'inscrivent à chaque cours sur votre site, avec liste d'attente automatique, places fixes chaque semaine et suivi des mensualités.",
+      },
+      eyebrow: "Pilates, yoga, danse & arts martiaux",
+      headline1: "Des cours complets,",
+      headline2: "réservés sur votre propre site.",
+      sub: "Un site qui présente votre planning, vos cours et vos professeurs, et une plateforme de cours qui permet à l'élève de réserver sa place en quelques secondes. Quand un cours est complet, la liste d'attente s'occupe du reste.",
+      strip: [
+        "Aucune commission par inscription",
+        "Liste d'attente automatique",
+        "Places fixes & mensualités",
+        "Français · Anglais · Allemand · Portugais",
+      ],
+      site: {
+        headline: "Un site pensé pour remplir vos cours.",
+        items: [
+          {
+            title: "Un planning toujours juste",
+            body: "Les cours de la semaine, le niveau et les places restantes, lus directement dans votre tableau de bord. Vous changez le planning une fois, le site suit.",
+          },
+          {
+            title: "Une action claire : s'inscrire",
+            body: "Un bouton sur chaque cours, plutôt que des messages pour savoir s'il reste de la place.",
+          },
+          {
+            title: "Trouvé à proximité",
+            body: "Référencement local, avec votre adresse et votre planning, rapide sur mobile.",
+          },
+        ],
+      },
+      platform: {
+        eyebrow: "TableFront Cours",
+        headline: "Du planning à la place réservée, en une minute.",
+        sub: "L'élève choisit le cours, laisse son nom et son contact, et il est inscrit. Pas de compte, rien à télécharger. Si le cours est complet, il rejoint la liste d'attente.",
+        features: [
+          {
+            title: "Planning hebdomadaire et cours ponctuels",
+            body: "Définissez chaque cours une fois, avec durée, niveau, professeur et capacité, puis placez-le dans le planning. Stages et cours supplémentaires s'ajoutent comme cours ponctuels.",
+          },
+          {
+            title: "Une liste d'attente qui avance seule",
+            body: "Quand quelqu'un annule, la première personne en attente obtient la place et est prévenue par e-mail. Vous n'appelez personne.",
+          },
+          {
+            title: "Des places fixes pour les habitués",
+            body: "L'élève qui vient chaque mardi à 18h30 est inscrit automatiquement, semaine après semaine, sans avoir à réserver.",
+          },
+          {
+            title: "Présences et fiche par élève",
+            body: "Marquez qui est venu et qui a manqué chaque cours. Chaque élève a sa fiche : cours suivis, absences et prochaines inscriptions.",
+          },
+          {
+            title: "Les mensualités sous contrôle",
+            body: "Créez vos formules mensuelles et notez qui a payé, en espèces, par virement ou par carte. Vous voyez d'un coup d'œil ce qui reste à encaisser.",
+          },
+          {
+            title: "Sur mobile, comme une application",
+            body: "Le tableau de bord s'installe sur l'écran d'accueil de l'iPhone ou d'Android, pour noter les présences directement dans la salle.",
+          },
+        ],
+      },
+      own: {
+        eyebrow: "Pourquoi pas une application marketplace",
+        headline: "Vos élèves, votre planning, zéro commission.",
+        points: [
+          {
+            title: "Rien par inscription",
+            body: "La plateforme a un prix mensuel fixe, ou elle est incluse dans votre formule de site. Nous ne prenons rien par cours ni par élève.",
+          },
+          {
+            title: "L'élève reste sur votre site",
+            body: "L'inscription se fait sur votre domaine, dans votre design, et non dans une application qui lui montre aussi le studio d'à côté.",
+          },
+          {
+            title: "La liste d'élèves est à vous",
+            body: "Noms, contacts et présences restent dans votre tableau de bord, pas dans la base marketing d'une autre entreprise.",
+          },
+        ],
+      },
+      get: {
+        headline: "Deux façons de l'obtenir.",
+        plans: [
+          {
+            title: "Inclus dans Mensuel Professionnel",
+            body: "Votre site et la plateforme de cours ensemble : nous créons, hébergeons et entretenons le site et configurons vos cours, votre planning et vos formules avec vous. Une mensualité, aucun coût par inscription.",
+          },
+          {
+            title: "Ou la plateforme seule",
+            body: "Vous avez déjà un site, ou préférez l'acheter en une fois ? Prenez seulement la plateforme de cours : le même widget, tableau de bord et e-mails, intégrés à votre site actuel avec une seule ligne de code.",
+          },
+        ],
+      },
+      setup: {
+        eyebrow: "Bon à savoir",
+        items: [
+          {
+            title: "Nous configurons tout pour vous",
+            body: "Il n'y a pas d'inscription en libre-service. Nous créons vos cours, votre planning et vos formules avec vous et intégrons le widget le jour du lancement.",
+          },
+          {
+            title: "Vos règles d'inscription",
+            body: "Vous décidez combien de jours à l'avance on peut réserver, quand les inscriptions ferment et jusqu'à quand l'élève peut annuler en ligne.",
+          },
+          {
+            title: "E-mail, pas SMS",
+            body: "Confirmations, rappels la veille et avis de liste d'attente partent par e-mail. Rien n'est encaissé en ligne : l'élève vous paie directement.",
+          },
+        ],
+      },
+      exitTitle: "Envie de le voir avec votre propre planning ?",
+      exitSub: "Réservez un appel et nous vous montrons le tableau de bord et le widget.",
+      mock: {
+        widgetTitle: "S'inscrire à un cours",
+        day: "Mar. 18 nov.",
+        classes: [
+          { name: "Pilates Reformer", meta: "18:30 · 55 min", spots: "2 places" },
+          { name: "Yoga Vinyasa", meta: "19:30 · 60 min", spots: "Complet" },
+          { name: "Pilates Mat", meta: "20:30 · 50 min", spots: "6 places" },
+        ],
+        button: "Réserver ma place",
+        confirmed: "Place réservée !",
+        confirmedSub: "Pilates Reformer · mar. 18:30",
+        sessionTitle: "Reformer",
+        sessionMeta: "18:30 · 6/8",
+        students: [
+          { name: "Marta Lopes", tag: "Fixe" },
+          { name: "Rui Tavares", tag: "Fixe" },
+          { name: "Ana Ribeiro", tag: "Nouveau" },
+          { name: "Sofia Nunes", tag: "" },
+        ],
+        waitlist: "Yoga 19:30",
+        waitlistMeta: "2 en attente",
+        fees: "Mensualités",
+        feesMeta: "18 sur 22 payées",
       },
     },
 

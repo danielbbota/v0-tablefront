@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { CALENDLY_URL, isLocale, SITE_URL } from "@/lib/i18n/config"
+import { PLATFORM_BUSINESSES } from "@/lib/business"
 import { getDictionary } from "@/lib/i18n/get-dictionary"
 import { languageAlternates, openGraphFor } from "@/lib/seo"
 import { Navigation } from "@/components/site/navigation"
@@ -59,7 +60,7 @@ export default async function PricingPage({ params }: { params: Promise<{ lang: 
         <PricingPlans
           lang={lang}
           dict={dict.plans}
-          platforms={(["restaurants", "stays", "beauty"] as const).map((type) => ({
+          platforms={PLATFORM_BUSINESSES.map((type) => ({
             type,
             label: dict.business.chooser.items[type].platform,
             business: dict.business.labels[type],

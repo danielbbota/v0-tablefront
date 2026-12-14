@@ -23,7 +23,7 @@ interface Booking {
 const CAP = 30
 const SLOTS = ["18:30", "19:00", "19:30", "20:00", "20:30", "21:00"]
 
-/** Casa Marisa's dining room, in the same units the real floor-plan editor uses. */
+/** The demo restaurant's dining room, in the same units the real floor-plan editor uses. */
 const TABLES: { id: string; round: boolean; x: number; y: number; w: number; h: number; seats: number }[] = [
   { id: "1", round: true, x: 80, y: 170, w: 100, h: 100, seats: 2 },
   { id: "2", round: false, x: 230, y: 175, w: 90, h: 90, seats: 2 },
@@ -74,7 +74,7 @@ const fill = (template: string, values: Record<string, string | number>) =>
  * team — day view, then floor map. Fictional restaurant and guests, nothing
  * is sent anywhere. Initial state is constant so server and client agree.
  */
-export function InteractiveTour({ dict }: { dict: Tour }) {
+export function InteractiveTour({ dict, demoHref }: { dict: Tour; demoHref?: string }) {
   const topRef = useRef<HTMLDivElement>(null)
   const stageRef = useRef<HTMLDivElement>(null)
   const [step, setStep] = useState(0)
@@ -209,7 +209,22 @@ export function InteractiveTour({ dict }: { dict: Tour }) {
           </nav>
         </div>
         <h2 className="mt-2 font-serif text-h2 font-medium text-heading text-balance">{dict.headline}</h2>
-        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{dict.sub}</p>
+        <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+          {dict.sub}
+          {demoHref && (
+            <>
+              {" "}
+              <a
+                href={demoHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="link-brass font-medium text-heading"
+              >
+                {dict.demoCta} →
+              </a>
+            </>
+          )}
+        </p>
       </div>
 
       <div className="mt-6 grid items-start gap-10 md:grid-cols-[minmax(0,320px)_minmax(0,1fr)] lg:grid-cols-[minmax(0,420px)_minmax(0,1fr)] lg:gap-12">
