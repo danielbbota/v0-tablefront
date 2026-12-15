@@ -54,8 +54,8 @@ const fr: Dictionary = {
       ariaLabel: "Le site d'un client sur un téléphone reçoit une réservation, une commande, un rendez-vous et une vente, avec un graphique qui grimpe.",
       items: [
       {
-        name: "Casa Marisa",
-        tagline: "Dîner dès 18 h, du mardi au dimanche",
+        name: "Preia-Mar",
+        tagline: "Poisson & grillades à Vilamoura",
         cta: "Réserver une table",
         notifTitle: "Nouvelle réservation",
         notifDetail: "Table pour 4 · ven. 20 h",
@@ -261,7 +261,7 @@ const fr: Dictionary = {
         tagline: "Tout est pris en charge — réservations comprises.",
         features: [
           "Tout ce qu'inclut Mensuel Essentiel",
-          "Plateforme de réservation incluse : tables, séjours ou rendez-vous",
+          "Plateforme de réservation incluse : tables, séjours, rendez-vous ou cours",
           "Support prioritaire",
           "Rapport de performance trimestriel",
         ],
@@ -272,7 +272,7 @@ const fr: Dictionary = {
         features: [
           "Widget de réservation sur votre site actuel",
           "E-mails de confirmation, de rappel & d'annulation",
-          "Pour tables, séjours ou rendez-vous, chacun avec son tableau de bord",
+          "Pour tables, séjours, rendez-vous ou cours, chacun avec son tableau de bord",
           "Widget & e-mails en FR · EN · DE · PT",
           "Installé avec vous, sans coût par réservation",
         ],
@@ -292,7 +292,7 @@ const fr: Dictionary = {
     items: {
       oneTime: { title: "Création unique", body: "Payez une fois. Le site est à vous." },
       monthly: { title: "Partenariat mensuel", body: "Site, hébergement et maintenance en une mensualité. Contrat de 12 mois." },
-      platform: { title: "La plateforme de réservation seule", body: "Réservations de table, séjours ou rendez-vous sur le site que vous avez déjà." },
+      platform: { title: "La plateforme de réservation seule", body: "Réservations de table, séjours, rendez-vous ou cours sur le site que vous avez déjà." },
     },
     cta: "Voir toutes les formules",
   },
@@ -341,7 +341,7 @@ const fr: Dictionary = {
       },
       {
         q: "Que se passe-t-il quand mes prix ou mon offre changent ?",
-        a: "Envoyez-nous le changement et nous le devisons comme une petite mise à jour — quelle que soit la formule. Petit changement, petite facture.",
+        a: "Envoyez-nous le changement et nous le devisons comme une petite mise à jour — quelle que soit la formule. Petit changement, petite facture. Un restaurant équipé de notre plateforme de réservation modifie lui-même sa carte dans le tableau de bord, quand il veut.",
       },
       {
         q: "Travaillez-vous uniquement en Suisse et au Portugal ?",
@@ -389,7 +389,7 @@ const fr: Dictionary = {
     site: {
       headline: "Un site pensé pour remplir vos tables.",
       items: [
-        { title: "Carte, horaires et adresse", body: "Ce que les clients cherchent en premier, lisible sur mobile et facile à tenir à jour." },
+        { title: "Carte, horaires et adresse", body: "Ce que les clients cherchent en premier, lisible sur mobile. Vous gérez la carte dans votre tableau de bord et le site se met à jour tout seul en quelques minutes." },
         { title: "Une action claire : réserver une table", body: "Un bouton de réservation sur chaque page, plutôt qu'un téléphone qui sonne en plein service." },
         { title: "Trouvé à proximité", body: "Référencement local, Google Maps et appel en un clic." },
       ],
@@ -403,7 +403,7 @@ const fr: Dictionary = {
     },
     tour: {
       eyebrow: "Essayez vous-même",
-      headline: "Vivez un vendredi soir à la Casa Marisa.",
+      headline: "Vivez un vendredi soir au Preia-Mar.",
       sub: "Une copie fonctionnelle du widget et du tableau de bord, avec des clients fictifs. Rien n'est enregistré — faites comme chez vous.",
       steps: [
         {
@@ -436,9 +436,10 @@ const fr: Dictionary = {
       ],
       back: "Retour",
       next: ["Voir côté restaurant", "Voir sur le plan de salle"],
+      demoCta: "Voir le site complet du Preia-Mar",
       restart: "Recommencer",
-      restaurant: "Casa Marisa",
-      restaurantSub: "Dîner dès 18 h, du mardi au dimanche",
+      restaurant: "Preia-Mar",
+      restaurantSub: "Poisson & grillades à Vilamoura",
       url: "app.tablesfront.com/day",
       widget: {
         title: "Réserver une table",
@@ -466,11 +467,11 @@ const fr: Dictionary = {
         now: "à l'instant",
         newTag: "Nouveau",
         guestSubject: "Réservation confirmée",
-        guestBody: "Bonjour {first}, votre table à la Casa Marisa est confirmée.",
+        guestBody: "Bonjour {first}, votre table au Preia-Mar est confirmée.",
         at: "à",
         cancelLine: "Besoin d'annuler ? Utilisez ce lien.",
         ownerSubject: "Nouvelle réservation",
-        ownerBody: "Nouvelle réservation en ligne pour Casa Marisa :",
+        ownerBody: "Nouvelle réservation en ligne pour Preia-Mar :",
         ownerManage: "Gérez-la dans votre tableau de bord TableFront.",
         otherDay: "Vous avez choisi un autre jour : l'étape 2 montre le vendredi 14 novembre. Pour voir votre réservation dans le tableau de bord, réservez pour le ven. 14 nov.",
       },
@@ -560,12 +561,12 @@ const fr: Dictionary = {
           body: "Horaires par jour, intervalle des créneaux, durée de table et nombre de couverts acceptés en ligne par créneau. Les réservations par téléphone peuvent toujours s'ajouter.",
         },
         {
-          title: "Vous êtes prévenu en premier",
-          body: "Un e-mail pour chaque nouvelle réservation en ligne et chaque annulation — l'équipe n'est jamais prise de court.",
+          title: "Votre carte, mise à jour par vous",
+          body: "Rubriques, plats et prix, avec photo et allergènes par plat, en plusieurs langues. Le site se met à jour tout seul en quelques minutes.",
         },
         {
-          title: "Quatre langues, automatiquement",
-          body: "Le widget suit la langue du navigateur du client — français, anglais, allemand ou portugais — et revient à la vôtre sinon.",
+          title: "Sur mobile, comme une application",
+          body: "Le tableau de bord s'installe sur l'écran d'accueil de l'iPhone ou d'Android. Vous recevez un e-mail à chaque nouvelle réservation et annulation.",
         },
       ],
     },
@@ -637,6 +638,7 @@ const fr: Dictionary = {
     linkStory: "Notre histoire",
     linkFaq: "FAQ",
     linkPricing: "Tarifs",
+    linkDemos: "Sites de démonstration",
     linkCall: "Réserver un appel",
     linkPrototype: "Prototype gratuit",
     linkLogin: "Connexion Réservations",

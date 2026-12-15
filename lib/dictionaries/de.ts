@@ -54,8 +54,8 @@ const de: Dictionary = {
       ariaLabel: "Eine Kundenwebsite auf einem Smartphone erhält eine Reservierung, eine Bestellung, einen Termin und einen Verkauf, daneben steigt ein Diagramm.",
       items: [
       {
-        name: "Casa Marisa",
-        tagline: "Abendessen ab 18:00, Dienstag bis Sonntag",
+        name: "Preia-Mar",
+        tagline: "Fisch vom Holzkohlegrill in Vilamoura",
         cta: "Tisch reservieren",
         notifTitle: "Neue Reservierung",
         notifDetail: "Tisch für 4 · Fr 20:00",
@@ -261,7 +261,7 @@ const de: Dictionary = {
         tagline: "Alles erledigt — inklusive Buchungen.",
         features: [
           "Alles aus Monatlich Essential",
-          "Buchungsplattform inklusive: Tische, Übernachtungen oder Termine",
+          "Buchungsplattform inklusive: Tische, Übernachtungen, Termine oder Kurse",
           "Prioritäts-Support",
           "Vierteljährlicher Leistungsbericht",
         ],
@@ -272,7 +272,7 @@ const de: Dictionary = {
         features: [
           "Buchungs-Widget auf Ihrer bestehenden Website",
           "Bestätigungs-, Erinnerungs- & Stornierungs-E-Mails",
-          "Für Tische, Übernachtungen oder Termine, jeweils mit eigenem Dashboard",
+          "Für Tische, Übernachtungen, Termine oder Kurse, jeweils mit eigenem Dashboard",
           "Widget & E-Mails auf DE · EN · PT · FR",
           "Mit Ihnen eingerichtet, keine Gebühr pro Reservierung",
         ],
@@ -292,7 +292,7 @@ const de: Dictionary = {
     items: {
       oneTime: { title: "Einmaliger Aufbau", body: "Einmal bezahlen. Die Seite gehört Ihnen." },
       monthly: { title: "Monatliche Partnerschaft", body: "Website, Hosting und Wartung in einer Monatsgebühr. 12-Monats-Vertrag." },
-      platform: { title: "Nur die Buchungsplattform", body: "Tischreservierungen, Übernachtungen oder Termine auf Ihrer bestehenden Website." },
+      platform: { title: "Nur die Buchungsplattform", body: "Tischreservierungen, Übernachtungen, Termine oder Kurse auf Ihrer bestehenden Website." },
     },
     cta: "Alle Pakete ansehen",
   },
@@ -341,7 +341,7 @@ const de: Dictionary = {
       },
       {
         q: "Was passiert, wenn sich meine Preise oder mein Angebot ändern?",
-        a: "Schicken Sie uns die Änderung, und wir bieten sie als kleines Update an — bei jedem Plan. Kleine Änderung, kleine Rechnung.",
+        a: "Schicken Sie uns die Änderung, und wir bieten sie als kleines Update an — bei jedem Plan. Kleine Änderung, kleine Rechnung. Ein Restaurant mit unserer Reservierungsplattform ändert seine Speisekarte selbst im Dashboard, wann immer es will.",
       },
       {
         q: "Arbeiten Sie nur in der Schweiz und in Portugal?",
@@ -389,7 +389,7 @@ const de: Dictionary = {
     site: {
       headline: "Eine Website, die Tische füllt.",
       items: [
-        { title: "Speisekarte, Öffnungszeiten, Standort", body: "Was Gäste zuerst suchen, auf dem Handy gut lesbar und einfach aktuell zu halten." },
+        { title: "Speisekarte, Öffnungszeiten, Standort", body: "Was Gäste zuerst suchen, auf dem Handy gut lesbar. Die Speisekarte pflegen Sie selbst im Dashboard, und die Website aktualisiert sich innert Minuten von allein." },
         { title: "Eine klare Aktion: Tisch reservieren", body: "Ein Reservierungsknopf auf jeder Seite, statt eines Telefons, das mitten im Service klingelt." },
         { title: "In der Nähe gefunden", body: "Lokales SEO, Google Maps und Click-to-Call." },
       ],
@@ -403,7 +403,7 @@ const de: Dictionary = {
     },
     tour: {
       eyebrow: "Selbst ausprobieren",
-      headline: "Klicken Sie sich durch einen Freitagabend im Casa Marisa.",
+      headline: "Klicken Sie sich durch einen Freitagabend im Preia-Mar.",
       sub: "Eine funktionierende Kopie von Widget und Dashboard, mit erfundenen Gästen. Nichts davon wird gespeichert — probieren Sie ruhig alles aus.",
       steps: [
         {
@@ -436,9 +436,10 @@ const de: Dictionary = {
       ],
       back: "Zurück",
       next: ["Die Seite des Restaurants sehen", "Im Tischplan ansehen"],
+      demoCta: "Die ganze Preia-Mar-Website ansehen",
       restart: "Von vorne",
-      restaurant: "Casa Marisa",
-      restaurantSub: "Abendessen ab 18:00, Dienstag bis Sonntag",
+      restaurant: "Preia-Mar",
+      restaurantSub: "Fisch vom Holzkohlegrill in Vilamoura",
       url: "app.tablesfront.com/day",
       widget: {
         title: "Tisch reservieren",
@@ -466,11 +467,11 @@ const de: Dictionary = {
         now: "gerade eben",
         newTag: "Neu",
         guestSubject: "Reservierung bestätigt",
-        guestBody: "Hallo {first}, Ihr Tisch im Casa Marisa ist bestätigt.",
+        guestBody: "Hallo {first}, Ihr Tisch im Preia-Mar ist bestätigt.",
         at: "um",
         cancelLine: "Stornieren? Über diesen Link.",
         ownerSubject: "Neue Reservierung",
-        ownerBody: "Neue Online-Reservierung für Casa Marisa:",
+        ownerBody: "Neue Online-Reservierung für Preia-Mar:",
         ownerManage: "Verwalten Sie sie in Ihrem TableFront-Dashboard.",
         otherDay: "Sie haben einen anderen Tag gewählt: Schritt 2 zeigt Freitag, den 14. November. Um Ihre Reservierung im Dashboard zu sehen, reservieren Sie für Fr 14. Nov.",
       },
@@ -560,12 +561,12 @@ const de: Dictionary = {
           body: "Öffnungszeiten pro Tag, Zeitfenster, Verweildauer und wie viele Gedecke Sie online pro Zeitfenster annehmen. Telefonreservierungen passen immer noch obendrauf.",
         },
         {
-          title: "Sie erfahren es zuerst",
-          body: "Eine E-Mail für jede neue Online-Reservierung und jede Stornierung — das Team wird nie überrascht.",
+          title: "Ihre Speisekarte, von Ihnen gepflegt",
+          body: "Rubriken, Gerichte und Preise, mit Foto und Allergenen, in mehreren Sprachen. Die Website aktualisiert sich innert Minuten.",
         },
         {
-          title: "Vier Sprachen, automatisch",
-          body: "Das Widget folgt der Browsersprache des Gastes — Deutsch, Englisch, Portugiesisch oder Französisch — und fällt auf Ihre zurück.",
+          title: "Auf dem Handy, wie eine App",
+          body: "Das Dashboard lässt sich auf dem Startbildschirm von iPhone und Android installieren. Neue Reservierungen und Stornierungen kommen per E-Mail.",
         },
       ],
     },
@@ -637,6 +638,7 @@ const de: Dictionary = {
     linkStory: "Unsere Geschichte",
     linkFaq: "FAQ",
     linkPricing: "Preise",
+    linkDemos: "Beispiel-Websites",
     linkCall: "Gespräch buchen",
     linkPrototype: "Gratis-Prototyp",
     linkLogin: "Login Reservierungen",

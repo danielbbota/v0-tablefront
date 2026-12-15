@@ -3,11 +3,12 @@ import { notFound } from "next/navigation"
 import { isLocale, SITE_URL } from "@/lib/i18n/config"
 import { getDictionary } from "@/lib/i18n/get-dictionary"
 import { languageAlternates, openGraphFor } from "@/lib/seo"
-import { BUSINESS_PATH, BUSINESS_PLANS } from "@/lib/business"
+import { BUSINESS_PATH, BUSINESS_PLANS, demoUrls } from "@/lib/business"
 import { Navigation } from "@/components/site/navigation"
 import { Footer } from "@/components/site/footer"
 import { RevealInit } from "@/components/site/reveal-init"
 import { DemoVideo } from "@/components/reservations/demo-video"
+import { demoLinks } from "@/components/business/business-page"
 import { InteractiveTour } from "@/components/reservations/interactive-tour"
 import {
   ExitSection,
@@ -69,6 +70,7 @@ export default async function RestaurantsPage({ params }: { params: Promise<{ la
           primaryLabel={t.ctaPrimary}
           secondary={{ href: `/${lang}#free-prototype`, label: common.ctaPrototype }}
           login={{ hint: t.loginHint, cta: t.loginCta }}
+          demos={demoLinks("restaurants", lang, dict.business.demos)}
         />
 
         <SiteSection eyebrow={common.siteEyebrow} headline={t.site.headline} items={t.site.items} />
@@ -79,7 +81,7 @@ export default async function RestaurantsPage({ params }: { params: Promise<{ la
         {/* Interactive tour — brings its own compact heading and scales to fit one screen */}
         <section id="tour" className="scroll-mt-20 border-t border-border bg-surface py-16 md:py-[clamp(2rem,5svh,4rem)]">
           <div className="mx-auto max-w-[1280px] px-6 lg:px-8">
-            <InteractiveTour dict={t.tour} />
+            <InteractiveTour dict={t.tour} demoHref={demoUrls("restaurants", lang)[0]} />
           </div>
         </section>
 

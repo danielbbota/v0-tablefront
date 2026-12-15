@@ -5,6 +5,7 @@ const business: BusinessDict = {
     restaurants: "Restaurantes, bares & cafés",
     stays: "Alojamento",
     beauty: "Saúde & beleza",
+    classes: "Aulas & estúdios",
     shops: "Produtores & lojas",
   },
 
@@ -12,6 +13,7 @@ const business: BusinessDict = {
     eyebrow: "Encontre o seu negócio",
     headline: "Que tipo de negócio tem?",
     sub: "Escolha o seu para ver o website que construímos para ele e a plataforma de reservas que vem incluída.",
+    demosCta: "Ver os sites de amostra a funcionar",
     platformLabel: "Inclui",
     cta: "Ver como funciona",
     items: {
@@ -26,9 +28,14 @@ const business: BusinessDict = {
         platform: "Reservas de estadia",
       },
       beauty: {
-        examples: "Salões, barbearias, clínicas, estúdios",
+        examples: "Salões, barbearias, clínicas, estética",
         body: "Serviços, equipa e preços apresentados com clareza, com marcações online que enchem a agenda enquanto está com um cliente.",
         platform: "Marcações",
+      },
+      classes: {
+        examples: "Pilates, yoga, dança, artes marciais",
+        body: "Horário, modalidades e professores, com inscrição online em cada aula e lista de espera automática quando enche.",
+        platform: "Aulas de grupo",
       },
       shops: {
         examples: "Produtores artesanais, boutiques, lojas online",
@@ -36,6 +43,14 @@ const business: BusinessDict = {
         platform: "Loja online",
       },
     },
+  },
+
+  /** The live demo sites (real widget, demo accounts). URLs live in `lib/business.ts`. */
+  demos: {
+    restaurants: { hint: "Faça uma reserva de teste e receba o e-mail a sério:", links: ["Preia-Mar, restaurante de demonstração"] },
+    stays: { hint: "Faça uma reserva de teste e receba o e-mail a sério:", links: ["Monte da Cal, casa de campo de demonstração"] },
+    beauty: { hint: "Faça uma marcação de teste e receba o e-mail a sério:", links: ["Salina, salão de demonstração"] },
+    classes: { hint: "Inscreva-se numa aula de teste e receba o e-mail a sério:", links: ["Açoteia, estúdio de pilates de demonstração"] },
   },
 
   common: {
@@ -116,8 +131,8 @@ const business: BusinessDict = {
             body: "Confirmação imediata, lembrete na véspera com a sua hora de check-in e um link para cancelar sem ter de ligar. Recebe um e-mail por cada nova reserva e por cada cancelamento.",
           },
           {
-            title: "Quatro línguas, automaticamente",
-            body: "O widget e os e-mails seguem a língua do hóspede: português, inglês, alemão ou francês.",
+            title: "No telemóvel, como uma aplicação",
+            body: "O painel instala-se no ecrã principal do iPhone ou do Android e abre em ecrã inteiro. Todas as páginas cabem no ecrã, com a navegação em baixo, ao alcance do polegar.",
           },
         ],
       },
@@ -197,9 +212,9 @@ const business: BusinessDict = {
       meta: {
         title: "Saúde & beleza — Marcações online no seu próprio website",
         description:
-          "Websites para salões, barbearias, clínicas e estúdios com o TableFront Marcações: os clientes escolhem o serviço, o profissional e a hora no seu site, e a equipa trabalha a partir de um calendário do dia.",
+          "Websites para salões, barbearias e clínicas com o TableFront Marcações: os clientes escolhem o serviço, o profissional e a hora no seu site, e a equipa trabalha a partir de um calendário do dia.",
       },
-      eyebrow: "Salões, barbearias, clínicas & estúdios",
+      eyebrow: "Salões, barbearias & clínicas",
       headline1: "Uma agenda cheia,",
       headline2: "marcada no seu próprio website.",
       sub: "Um website que apresenta os seus serviços, a equipa e os preços com clareza, e uma plataforma de marcações que deixa o cliente marcar com a pessoa certa à hora certa, enquanto está ocupado com outro cliente.",
@@ -252,8 +267,8 @@ const business: BusinessDict = {
             body: "Confirmação imediata, lembrete na véspera e um link para cancelar sem ter de ligar. Recebe um e-mail por cada nova marcação e por cada cancelamento.",
           },
           {
-            title: "Quatro línguas, automaticamente",
-            body: "O widget e os e-mails seguem a língua do cliente: português, inglês, alemão ou francês.",
+            title: "No telemóvel, como uma aplicação",
+            body: "O painel instala-se no ecrã principal do iPhone ou do Android e abre em ecrã inteiro. Todas as páginas cabem no ecrã, com a navegação em baixo, ao alcance do polegar.",
           },
         ],
       },
@@ -325,6 +340,145 @@ const business: BusinessDict = {
         agendaMeta: "9 marcações",
         columns: ["Nora", "Tiago"],
         blocks: ["Corte & cor", "Brushing", "Corte de homem", "Barba", "Coloração"],
+      },
+    },
+
+    classes: {
+      meta: {
+        title: "Aulas & estúdios — Inscrições online nas suas aulas, no seu próprio website",
+        description: "Websites para estúdios de pilates e yoga, escolas de dança e academias de artes marciais com o TableFront Aulas: os alunos inscrevem-se em cada aula no seu site, com lista de espera automática, lugares fixos e controlo de mensalidades.",
+      },
+      eyebrow: "Pilates, yoga, dança & artes marciais",
+      headline1: "Aulas cheias,",
+      headline2: "com inscrição no seu próprio website.",
+      sub: "Um website que mostra o horário, as modalidades e os professores, e uma plataforma de aulas que deixa o aluno garantir o lugar em segundos. Quando uma aula enche, a lista de espera trata do resto.",
+      strip: [
+        "Sem comissão por inscrição",
+        "Lista de espera automática",
+        "Lugares fixos & mensalidades",
+        "Português · Inglês · Alemão · Francês",
+      ],
+      site: {
+        headline: "Um website feito para encher as aulas.",
+        items: [
+          {
+            title: "O horário sempre certo",
+            body: "As aulas da semana, o nível e os lugares que restam, lidos diretamente do seu painel. Muda o horário uma vez e o site acompanha.",
+          },
+          {
+            title: "Uma única ação clara: inscrever-se",
+            body: "Um botão em cada aula, em vez de mensagens a perguntar se ainda há lugar.",
+          },
+          {
+            title: "Encontrado por quem está perto",
+            body: "Configuração de SEO local, com a sua morada e o seu horário, rápido no telemóvel.",
+          },
+        ],
+      },
+      platform: {
+        eyebrow: "TableFront Aulas",
+        headline: "Do horário ao lugar garantido, num minuto.",
+        sub: "O aluno escolhe a aula, deixa o nome e o contacto e fica inscrito. Não cria conta, não descarrega nada. Se a aula estiver cheia, entra na lista de espera.",
+        features: [
+          {
+            title: "Horário semanal e aulas pontuais",
+            body: "Defina cada aula uma vez, com duração, nível, professor e lotação, e coloque-a no horário semanal. Workshops e aulas extra entram como aulas pontuais.",
+          },
+          {
+            title: "Uma lista de espera que anda sozinha",
+            body: "Quando alguém cancela, a primeira pessoa em espera fica com o lugar e é avisada por e-mail. Não tem de ligar a ninguém.",
+          },
+          {
+            title: "Lugares fixos para quem vem sempre",
+            body: "O aluno que vem todas as terças às 18:30 fica inscrito automaticamente, semana após semana, sem ter de reservar.",
+          },
+          {
+            title: "Presenças e ficha de cada aluno",
+            body: "Marque quem veio e quem faltou em cada aula. Cada aluno tem a sua ficha, com as aulas feitas, as faltas e as próximas inscrições.",
+          },
+          {
+            title: "Mensalidades sob controlo",
+            body: "Crie os seus planos mensais e registe quem já pagou, em dinheiro, MB Way, transferência ou cartão. Vê num relance o que falta receber.",
+          },
+          {
+            title: "No telemóvel, como uma aplicação",
+            body: "O painel instala-se no ecrã principal do iPhone ou do Android e abre em ecrã inteiro, para marcar presenças na própria sala.",
+          },
+        ],
+      },
+      own: {
+        eyebrow: "Porquê não uma aplicação de marketplace",
+        headline: "Os seus alunos, o seu horário, zero comissão.",
+        points: [
+          {
+            title: "Nada por inscrição",
+            body: "A plataforma tem um preço mensal fixo, ou vem incluída no seu plano de website. Não ficamos com nada por aula nem por aluno.",
+          },
+          {
+            title: "O aluno fica no seu site",
+            body: "A inscrição acontece no seu domínio, no seu design, e não numa aplicação que também lhe mostra o estúdio da rua ao lado.",
+          },
+          {
+            title: "A lista de alunos é sua",
+            body: "Nomes, contactos e presenças ficam no seu painel, e não na base de dados de marketing de outra empresa.",
+          },
+        ],
+      },
+      get: {
+        headline: "Duas formas de o ter.",
+        plans: [
+          {
+            title: "Incluído no Mensal Profissional",
+            body: "O seu website e a plataforma de aulas juntos: construímos, alojamos e mantemos o site e configuramos as aulas, o horário e os planos consigo. Uma mensalidade, sem custo por inscrição.",
+          },
+          {
+            title: "Ou só a plataforma",
+            body: "Já tem website, ou prefere comprar o seu site de uma vez? Leve apenas a plataforma de aulas: o mesmo widget, painel e e-mails, integrados no seu site atual com uma única linha de código.",
+          },
+        ],
+      },
+      setup: {
+        eyebrow: "Bom saber",
+        items: [
+          {
+            title: "Configuramos tudo por si",
+            body: "Não há registo self-service. Criamos as suas aulas, o horário e os planos consigo e integramos o widget no dia do lançamento.",
+          },
+          {
+            title: "As suas regras de inscrição",
+            body: "Decide com quantos dias de antecedência se pode reservar, quando fecham as inscrições e até quando o aluno pode cancelar online.",
+          },
+          {
+            title: "E-mail, não SMS",
+            body: "Confirmações, lembretes na véspera e avisos da lista de espera seguem por e-mail. Nada é cobrado online: o aluno paga-lhe diretamente.",
+          },
+        ],
+      },
+      exitTitle: "Quer vê-lo com o seu próprio horário?",
+      exitSub: "Agende uma chamada e mostramos-lhe o painel e o widget.",
+      mock: {
+        widgetTitle: "Inscrever-me numa aula",
+        day: "Ter 18 nov",
+        classes: [
+          { name: "Pilates Reformer", meta: "18:30 · 55 min", spots: "2 lugares" },
+          { name: "Yoga Vinyasa", meta: "19:30 · 60 min", spots: "Cheia" },
+          { name: "Pilates Mat", meta: "20:30 · 50 min", spots: "6 lugares" },
+        ],
+        button: "Garantir o meu lugar",
+        confirmed: "Lugar garantido!",
+        confirmedSub: "Pilates Reformer · Ter 18:30",
+        sessionTitle: "Reformer",
+        sessionMeta: "18:30 · 6/8",
+        students: [
+          { name: "Marta Lopes", tag: "Fixo" },
+          { name: "Rui Tavares", tag: "Fixo" },
+          { name: "Ana Ribeiro", tag: "Novo" },
+          { name: "Sofia Nunes", tag: "" },
+        ],
+        waitlist: "Yoga 19:30",
+        waitlistMeta: "2 em espera",
+        fees: "Mensalidades",
+        feesMeta: "18 de 22 pagas",
       },
     },
 

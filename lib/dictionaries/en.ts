@@ -54,8 +54,8 @@ const en = {
       ariaLabel: "A client website on a phone receiving a reservation, an order, an appointment and a sale, with a chart climbing.",
       items: [
       {
-        name: "Casa Marisa",
-        tagline: "Dinner from 18:00, Tuesday to Sunday",
+        name: "Preia-Mar",
+        tagline: "Fish & charcoal grill in Vilamoura",
         cta: "Reserve a table",
         notifTitle: "New reservation",
         notifDetail: "Table for 4 · Fri 20:00",
@@ -261,7 +261,7 @@ const en = {
         tagline: "Everything handled — including bookings.",
         features: [
           "Everything in Monthly Essential",
-          "Booking platform included: tables, stays or appointments",
+          "Booking platform included: tables, stays, appointments or classes",
           "Priority support",
           "Quarterly performance report",
         ],
@@ -272,7 +272,7 @@ const en = {
         features: [
           "Booking widget on your existing site",
           "Confirmation, reminder & cancellation emails",
-          "For tables, stays or appointments, each with its own dashboard",
+          "For tables, stays, appointments or classes, each with its own dashboard",
           "Widget & emails in EN · DE · PT · FR",
           "Set up with you, no per-booking fee",
         ],
@@ -292,7 +292,7 @@ const en = {
     items: {
       oneTime: { title: "One-time build", body: "Pay once. You own the site." },
       monthly: { title: "Monthly partnership", body: "Site, hosting and maintenance in one monthly fee. 12-month contract." },
-      platform: { title: "Booking platform only", body: "Table reservations, stays or appointments on the site you already have." },
+      platform: { title: "Booking platform only", body: "Table reservations, stays, appointments or classes on the site you already have." },
     },
     cta: "See all plans",
   },
@@ -341,7 +341,7 @@ const en = {
       },
       {
         q: "What happens when my prices or offer change?",
-        a: "Send us the change and we quote it as a small update — on every plan. Small change, small invoice.",
+        a: "Send us the change and we quote it as a small update — on every plan. Small change, small invoice. A restaurant on our reservations platform edits its own menu in the dashboard, whenever it likes.",
       },
       {
         q: "Do you only work in Switzerland and Portugal?",
@@ -391,7 +391,7 @@ const en = {
     site: {
       headline: "A website built to fill tables.",
       items: [
-        { title: "Menu, hours and location", body: "What guests look for first, readable on a phone and easy to keep current." },
+        { title: "Menu, hours and location", body: "What guests look for first, readable on a phone. You edit the menu in your dashboard and the site updates itself within minutes." },
         { title: "One clear action: book a table", body: "A booking button on every page, instead of a phone that rings in the middle of service." },
         { title: "Found nearby", body: "Local SEO setup, Google Maps and click-to-call." },
       ],
@@ -405,7 +405,7 @@ const en = {
     },
     tour: {
       eyebrow: "Try it yourself",
-      headline: "Click through a Friday night at Casa Marisa.",
+      headline: "Click through a Friday night at Preia-Mar.",
       sub: "A working copy of the widget and the dashboard, with fictional guests. Nothing you do here is saved — go ahead and play.",
       steps: [
         {
@@ -438,9 +438,10 @@ const en = {
       ],
       back: "Back",
       next: ["See the restaurant's side", "See it on the floor map"],
+      demoCta: "See the full Preia-Mar website",
       restart: "Start over",
-      restaurant: "Casa Marisa",
-      restaurantSub: "Dinner from 18:00, Tuesday to Sunday",
+      restaurant: "Preia-Mar",
+      restaurantSub: "Fish & charcoal grill in Vilamoura",
       url: "app.tablesfront.com/day",
       widget: {
         title: "Reserve a table",
@@ -468,11 +469,11 @@ const en = {
         now: "just now",
         newTag: "New",
         guestSubject: "Booking confirmed",
-        guestBody: "Hi {first}, your table at Casa Marisa is confirmed.",
+        guestBody: "Hi {first}, your table at Preia-Mar is confirmed.",
         at: "at",
         cancelLine: "Need to cancel? Use this link.",
         ownerSubject: "New booking",
-        ownerBody: "New online booking for Casa Marisa:",
+        ownerBody: "New online booking for Preia-Mar:",
         ownerManage: "Manage it in your TableFront dashboard.",
         otherDay: "You picked another day: step 2 shows Friday 14 November. To see your booking in the dashboard, book for Fri 14 Nov.",
       },
@@ -556,12 +557,12 @@ const en = {
           body: "Opening hours per day, slot interval, turn time and how many covers you accept online per slot. Phone bookings can always go on top.",
         },
         {
-          title: "You hear about it first",
-          body: "An email for every new online booking and every cancellation, so the team is never surprised.",
+          title: "Your menu, updated by you",
+          body: "Sections, dishes and prices, with a photo and allergens per dish, in several languages. Your website updates itself within minutes.",
         },
         {
-          title: "Four languages, automatically",
-          body: "The widget follows the guest's browser language — English, German, Portuguese or French — and falls back to yours.",
+          title: "On your phone, like an app",
+          body: "The dashboard installs to the home screen on iPhone and Android and opens full screen. You get an email for every new booking and cancellation.",
         },
       ],
     },
@@ -633,6 +634,7 @@ const en = {
     linkStory: "Our story",
     linkFaq: "FAQ",
     linkPricing: "Pricing",
+    linkDemos: "Sample websites",
     linkCall: "Book a call",
     linkPrototype: "Free prototype",
     linkLogin: "Reservations log in",

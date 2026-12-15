@@ -3,7 +3,7 @@ import { Wordmark } from "@/components/site/wordmark"
 import Link from "next/link"
 import { Instagram } from "lucide-react"
 import { APP_LOGIN_URL, CALENDLY_URL, INSTAGRAM_HANDLE, INSTAGRAM_URL, type Locale } from "@/lib/i18n/config"
-import { BUSINESS_PATH, BUSINESS_TYPES, type BusinessType } from "@/lib/business"
+import { BUSINESS_PATH, BUSINESS_TYPES, DEMOS_URL, type BusinessType } from "@/lib/business"
 import type { Dictionary } from "@/lib/dictionaries/en"
 
 const LINK_CLASS = "link-brass text-sm text-foreground/70 hover:text-heading"
@@ -73,6 +73,11 @@ export function Footer({
               <Link href={`/${lang}/pricing`} className={LINK_CLASS}>
                 {dict.linkPricing}
               </Link>
+            </li>
+            <li>
+              <a href={DEMOS_URL} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>
+                {dict.linkDemos}
+              </a>
             </li>
             <li>
               <Link href={`/${lang}#story`} className={LINK_CLASS}>

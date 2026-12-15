@@ -9,6 +9,7 @@ const business = {
     restaurants: "Restaurants, bars & cafés",
     stays: "Hotels & stays",
     beauty: "Health & beauty",
+    classes: "Classes & studios",
     shops: "Producers & shops",
   },
 
@@ -16,6 +17,7 @@ const business = {
     eyebrow: "Find your business",
     headline: "What kind of business do you run?",
     sub: "Choose yours to see the website we build for it, and the booking platform that comes with it.",
+    demosCta: "See the sample websites at work",
     platformLabel: "Comes with",
     cta: "See how it works",
     items: {
@@ -30,9 +32,14 @@ const business = {
         platform: "Stay bookings",
       },
       beauty: {
-        examples: "Salons, barbers, clinics, studios",
+        examples: "Salons, barbers, clinics, aesthetics",
         body: "Services, team and prices laid out clearly, with online appointments that fill your diary while you are with a client.",
         platform: "Appointments",
+      },
+      classes: {
+        examples: "Pilates, yoga, dance, martial arts",
+        body: "Timetable, classes and teachers, with online sign-up for every class and an automatic waiting list when it fills.",
+        platform: "Group classes",
       },
       shops: {
         examples: "Craft producers, boutiques, online stores",
@@ -40,6 +47,14 @@ const business = {
         platform: "Online shop",
       },
     },
+  },
+
+  /** The live demo sites (real widget, demo accounts). URLs live in `lib/business.ts`. */
+  demos: {
+    restaurants: { hint: "Make a test booking and get the real confirmation email:", links: ["Preia-Mar, demo restaurant"] },
+    stays: { hint: "Make a test booking and get the real confirmation email:", links: ["Monte da Cal, demo country house"] },
+    beauty: { hint: "Book a test appointment and get the real confirmation email:", links: ["Salina, demo salon"] },
+    classes: { hint: "Sign up for a test class and get the real confirmation email:", links: ["Açoteia, demo pilates studio"] },
   },
 
   common: {
@@ -120,8 +135,8 @@ const business = {
             body: "A confirmation at once, a reminder the day before with your check-in time, and a link to cancel without calling. You get an email for every new booking and every cancellation.",
           },
           {
-            title: "Four languages, automatically",
-            body: "The widget and the emails follow the guest's language: English, German, Portuguese or French.",
+            title: "On your phone, like an app",
+            body: "The dashboard installs to the home screen on iPhone and Android and opens full screen. Every page fits the screen, with the navigation at the bottom, within reach of your thumb.",
           },
         ],
       },
@@ -201,9 +216,9 @@ const business = {
       meta: {
         title: "Health & beauty — Online appointments on your own website",
         description:
-          "Websites for salons, barbers, clinics and studios with TableFront Appointments: clients choose a service, a professional and a time on your site, and your team works from one day calendar.",
+          "Websites for salons, barbers and clinics with TableFront Appointments: clients choose a service, a professional and a time on your site, and your team works from one day calendar.",
       },
-      eyebrow: "Salons, barbers, clinics & studios",
+      eyebrow: "Salons, barbers & clinics",
       headline1: "A full diary,",
       headline2: "booked on your own website.",
       sub: "A website that presents your services, team and prices clearly, and an appointments platform that lets clients book the right person at the right time, while you are busy with someone else.",
@@ -256,8 +271,8 @@ const business = {
             body: "A confirmation at once, a reminder the day before and a link to cancel without calling. You get an email for every new booking and every cancellation.",
           },
           {
-            title: "Four languages, automatically",
-            body: "The widget and the emails follow the client's language: English, German, Portuguese or French.",
+            title: "On your phone, like an app",
+            body: "The dashboard installs to the home screen on iPhone and Android and opens full screen. Every page fits the screen, with the navigation at the bottom, within reach of your thumb.",
           },
         ],
       },
@@ -329,6 +344,145 @@ const business = {
         agendaMeta: "9 appointments",
         columns: ["Nora", "Tiago"],
         blocks: ["Cut & colour", "Blow-dry", "Men's cut", "Beard", "Colour"],
+      },
+    },
+
+    classes: {
+      meta: {
+        title: "Classes & studios — Online sign-ups for your classes, on your own website",
+        description: "Websites for pilates and yoga studios, dance schools and martial arts gyms with TableFront Classes: students sign up for each class on your site, with an automatic waiting list, fixed weekly places and monthly fee tracking.",
+      },
+      eyebrow: "Pilates, yoga, dance & martial arts",
+      headline1: "Full classes,",
+      headline2: "booked on your own website.",
+      sub: "A website that shows your timetable, your classes and your teachers, and a class platform that lets a student secure a place in seconds. When a class fills up, the waiting list takes care of the rest.",
+      strip: [
+        "No commission per sign-up",
+        "Automatic waiting list",
+        "Fixed places & monthly fees",
+        "English · German · Portuguese · French",
+      ],
+      site: {
+        headline: "A website built to fill your classes.",
+        items: [
+          {
+            title: "A timetable that is always right",
+            body: "This week's classes, the level and the places left, read straight from your dashboard. Change the timetable once and the site follows.",
+          },
+          {
+            title: "One clear action: sign up",
+            body: "A button on every class, instead of messages asking whether there is still room.",
+          },
+          {
+            title: "Found nearby",
+            body: "Local SEO setup, with your address and your timetable, fast on a phone.",
+          },
+        ],
+      },
+      platform: {
+        eyebrow: "TableFront Classes",
+        headline: "From timetable to a secured place, in a minute.",
+        sub: "The student picks a class, leaves a name and contact and is signed up. No account, nothing to download. If the class is full, they join the waiting list.",
+        features: [
+          {
+            title: "Weekly timetable and one-off classes",
+            body: "Define each class once, with duration, level, teacher and capacity, and place it on the weekly timetable. Workshops and extra classes go in as one-offs.",
+          },
+          {
+            title: "A waiting list that moves by itself",
+            body: "When someone cancels, the first person waiting gets the place and is told by email. You do not have to call anyone.",
+          },
+          {
+            title: "Fixed places for your regulars",
+            body: "The student who comes every Tuesday at 18:30 is signed up automatically, week after week, without having to book.",
+          },
+          {
+            title: "Attendance and a record per student",
+            body: "Mark who came and who missed each class. Every student has a record with classes taken, no-shows and upcoming sign-ups.",
+          },
+          {
+            title: "Monthly fees under control",
+            body: "Create your monthly plans and record who has paid, by cash, transfer or card. You see at a glance what is still owed.",
+          },
+          {
+            title: "On your phone, like an app",
+            body: "The dashboard installs to the home screen on iPhone and Android and opens full screen, so you can take attendance in the room.",
+          },
+        ],
+      },
+      own: {
+        eyebrow: "Why not a marketplace app",
+        headline: "Your students, your timetable, zero commission.",
+        points: [
+          {
+            title: "Nothing per sign-up",
+            body: "The platform has a fixed monthly price, or comes with your website plan. We take nothing per class or per student.",
+          },
+          {
+            title: "The student stays on your site",
+            body: "The sign-up happens on your domain, in your design, not in an app that also shows them the studio down the road.",
+          },
+          {
+            title: "The student list is yours",
+            body: "Names, contacts and attendance stay in your dashboard, not in another company's marketing database.",
+          },
+        ],
+      },
+      get: {
+        headline: "Two ways to get it.",
+        plans: [
+          {
+            title: "Included in Monthly Professional",
+            body: "Your website and the class platform together: we build, host and maintain the site and set up your classes, timetable and plans with you. One monthly fee, no cost per sign-up.",
+          },
+          {
+            title: "Or the platform on its own",
+            body: "Already have a website, or prefer to buy your site outright? Take just the class platform: the same widget, dashboard and emails, embedded in your current site with a single line of code.",
+          },
+        ],
+      },
+      setup: {
+        eyebrow: "Good to know",
+        items: [
+          {
+            title: "We set it up for you",
+            body: "There is no self-serve sign-up. We create your classes, timetable and plans with you and embed the widget on launch day.",
+          },
+          {
+            title: "Your sign-up rules",
+            body: "You decide how many days ahead students can book, when sign-ups close and until when a student can cancel online.",
+          },
+          {
+            title: "Email, not SMS",
+            body: "Confirmations, day-before reminders and waiting-list notices go by email. Nothing is charged online: students pay you directly.",
+          },
+        ],
+      },
+      exitTitle: "Want to see it with your own timetable?",
+      exitSub: "Book a call and we will show you the dashboard and the widget.",
+      mock: {
+        widgetTitle: "Sign up for a class",
+        day: "Tue 18 Nov",
+        classes: [
+          { name: "Pilates Reformer", meta: "18:30 · 55 min", spots: "2 places" },
+          { name: "Vinyasa Yoga", meta: "19:30 · 60 min", spots: "Full" },
+          { name: "Pilates Mat", meta: "20:30 · 50 min", spots: "6 places" },
+        ],
+        button: "Secure my place",
+        confirmed: "Place secured!",
+        confirmedSub: "Pilates Reformer · Tue 18:30",
+        sessionTitle: "Reformer",
+        sessionMeta: "18:30 · 6/8",
+        students: [
+          { name: "Marta Lopes", tag: "Fixed" },
+          { name: "Rui Tavares", tag: "Fixed" },
+          { name: "Ana Ribeiro", tag: "New" },
+          { name: "Sofia Nunes", tag: "" },
+        ],
+        waitlist: "Yoga 19:30",
+        waitlistMeta: "2 waiting",
+        fees: "Monthly fees",
+        feesMeta: "18 of 22 paid",
       },
     },
 

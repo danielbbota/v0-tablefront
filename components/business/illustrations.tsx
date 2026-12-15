@@ -250,6 +250,79 @@ export function AppointmentsIllustration({ mock }: { mock: Pages["beauty"]["mock
   )
 }
 
+/* ---------------------------------------------------------------- classes */
+
+export function ClassesIllustration({ mock }: { mock: Pages["classes"]["mock"] }) {
+  return (
+    <Frame>
+      <WidgetCard title={mock.widgetTitle} toastTitle={mock.confirmed} toastDetail={mock.confirmedSub}>
+        <p className={`mt-4 ${LABEL}`}>{mock.day}</p>
+        <ul className="mt-2 space-y-2">
+          {mock.classes.map((item, index) => (
+            <li
+              key={item.name}
+              className={`flex items-center justify-between gap-3 rounded-md border px-3 py-2 ${
+                index === 0 ? "border-espresso bg-surface" : "border-border"
+              }`}
+            >
+              <span>
+                <span className="block text-sm font-medium text-heading">{item.name}</span>
+                <span className={`mt-0.5 block ${LABEL}`}>{item.meta}</span>
+              </span>
+              <span
+                className={`shrink-0 rounded-full border px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-[0.12em] ${
+                  index === 1 ? "border-primary bg-primary/15 text-primary-deeper" : "border-border text-muted-foreground"
+                }`}
+              >
+                {item.spots}
+              </span>
+            </li>
+          ))}
+        </ul>
+        <span className="btn btn-primary mt-5 w-full !px-4 !py-3 text-center">{mock.button}</span>
+      </WidgetCard>
+
+      <DashCard title={mock.sessionTitle} meta={mock.sessionMeta}>
+        <ul className="mt-4 divide-y divide-border">
+          {mock.students.map((student, index) => (
+            <li key={student.name} className="flex items-center justify-between gap-2 py-2.5">
+              <span className="flex min-w-0 items-center gap-2.5 text-sm text-heading">
+                <span
+                  className={`grid h-5 w-5 shrink-0 place-items-center rounded-full border ${
+                    index < 2 ? "border-brass bg-brass text-espresso" : "border-border text-transparent"
+                  }`}
+                >
+                  <Check className="h-3 w-3" strokeWidth={2.5} />
+                </span>
+                <span className="truncate">{student.name}</span>
+              </span>
+              {student.tag && (
+                <span
+                  className={`shrink-0 rounded-full border px-2 py-0.5 font-mono text-[9px] uppercase tracking-[0.1em] ${
+                    index === 2 ? "border-primary bg-primary/15 text-primary-deeper" : "border-border text-muted-foreground"
+                  }`}
+                >
+                  {student.tag}
+                </span>
+              )}
+            </li>
+          ))}
+        </ul>
+        <div className="mt-3 space-y-1.5 rounded-md bg-surface px-3 py-2.5">
+          <p className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
+            <span className={LABEL}>{mock.waitlist}</span>
+            <span className="text-xs text-heading">{mock.waitlistMeta}</span>
+          </p>
+          <p className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5">
+            <span className={LABEL}>{mock.fees}</span>
+            <span className="text-xs text-heading">{mock.feesMeta}</span>
+          </p>
+        </div>
+      </DashCard>
+    </Frame>
+  )
+}
+
 /* ------------------------------------------------------------------- shop */
 
 export function ShopIllustration({ mock }: { mock: Pages["shops"]["mock"] }) {

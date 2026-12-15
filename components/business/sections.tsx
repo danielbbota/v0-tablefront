@@ -38,6 +38,7 @@ export function PageHeader({
   primaryLabel,
   secondary,
   login,
+  demos,
 }: {
   eyebrow: string
   headline1: string
@@ -48,6 +49,8 @@ export function PageHeader({
   secondary: { href: string; label: string }
   /** Booking businesses only: the dashboard sign-in for existing clients. */
   login?: { hint: string; cta: string }
+  /** Booking businesses only: the live demo sites, where a test booking is real. */
+  demos?: { hint: string; links: { label: string; href: string }[] }
 }) {
   return (
     <header className={`${WRAP} pb-12 pt-28`}>
@@ -70,6 +73,19 @@ export function PageHeader({
           <a href={APP_LOGIN_URL} className="link-brass font-medium text-heading">
             {login.cta} →
           </a>
+        </p>
+      )}
+      {demos && demos.links.length > 0 && (
+        <p className="mt-2 flex flex-wrap items-baseline gap-x-2 gap-y-1 text-sm text-muted-foreground">
+          <span>{demos.hint}</span>
+          {demos.links.map((link, index) => (
+            <span key={link.href} className="inline-flex items-baseline gap-x-2">
+              {index > 0 && <span aria-hidden>·</span>}
+              <a href={link.href} target="_blank" rel="noopener noreferrer" className="link-brass font-medium text-heading">
+                {link.label} →
+              </a>
+            </span>
+          ))}
         </p>
       )}
       <ul className="mt-10 flex flex-wrap gap-x-8 gap-y-3">
