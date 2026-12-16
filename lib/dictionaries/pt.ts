@@ -4,9 +4,9 @@ import business from "./business.pt"
 const pt: Dictionary = {
   meta: {
     home: {
-      title: "TableFront — Websites que transformam visitas em reservas, encomendas e vendas",
+      title: "Criação de websites para restaurantes e negócios locais | TableFront",
       description:
-        "Websites para negócios que vendem diretamente aos clientes — hotelaria, saúde & beleza, produtores e lojas. Uma única ação clara: reservar, encomendar ou comprar. Live em 7 dias, protótipo gratuito primeiro.",
+        "Websites para restaurantes, alojamento local, salões e lojas, no Algarve e em todo o Portugal. Reservas sem comissões, online em 7 dias e protótipo gratuito primeiro.",
     },
     pricing: {
       title: "Preços — Pacotes de website fixos, em CHF ou EUR",
@@ -14,7 +14,7 @@ const pt: Dictionary = {
         "Preços transparentes para websites: construção única desde €490 / CHF 790, parcerias mensais desde €49 / CHF 79. Fixos por mercado, sem taxas ocultas, entrega em 7 dias.",
     },
     reservations: {
-      title: "Restaurantes — Reservas de mesa sem comissões no seu próprio website",
+      title: "Sites para restaurantes com reservas de mesa sem comissões",
       description: "TableFront Reservas: um widget de reservas sem comissões para restaurantes e cafés, com e-mails de confirmação e lembrete, mapa de sala em tempo real e vista do dia para a sua equipa. Incluído no plano Mensal Profissional, ou à parte para um website já existente.",
     },
     legal: {

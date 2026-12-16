@@ -74,7 +74,7 @@ const business: BusinessDict = {
   pages: {
     stays: {
       meta: {
-        title: "Alojamento — Reservas diretas no seu próprio website",
+        title: "Sites para alojamento local e hotéis com reservas diretas",
         description:
           "Websites para hotéis, guesthouses e alojamento local com o TableFront Estadias: os hóspedes reservam diretamente no seu site, com calendário por unidade, preços por época e sincronização de calendários com Airbnb, Booking.com e Vrbo.",
       },
@@ -210,7 +210,7 @@ const business: BusinessDict = {
 
     beauty: {
       meta: {
-        title: "Saúde & beleza — Marcações online no seu próprio website",
+        title: "Sites para salões, barbearias e clínicas com marcações online",
         description:
           "Websites para salões, barbearias e clínicas com o TableFront Marcações: os clientes escolhem o serviço, o profissional e a hora no seu site, e a equipa trabalha a partir de um calendário do dia.",
       },
@@ -345,7 +345,7 @@ const business: BusinessDict = {
 
     classes: {
       meta: {
-        title: "Aulas & estúdios — Inscrições online nas suas aulas, no seu próprio website",
+        title: "Sites para estúdios de pilates, yoga e dança com inscrições online",
         description: "Websites para estúdios de pilates e yoga, escolas de dança e academias de artes marciais com o TableFront Aulas: os alunos inscrevem-se em cada aula no seu site, com lista de espera automática, lugares fixos e controlo de mensalidades.",
       },
       eyebrow: "Pilates, yoga, dança & artes marciais",
@@ -484,7 +484,7 @@ const business: BusinessDict = {
 
     shops: {
       meta: {
-        title: "Produtores & lojas — Um website de marca com a sua própria loja online",
+        title: "Sites com loja online para produtores e pequenas lojas",
         description:
           "Websites para produtores artesanais, boutiques e pequenas lojas: um site de marca com loja online integrada, páginas de produto, checkout e envios, para vender diretamente em vez de através de marketplaces.",
       },

@@ -11,6 +11,7 @@ import {
 import { getDictionary } from "@/lib/i18n/get-dictionary"
 import { ogImageFor, ogLocaleForLocale } from "@/lib/seo"
 import { CurrencyProvider } from "@/lib/currency-context"
+import { organizationSchema } from "@/lib/structured-data"
 import "../globals.css"
 
 // Display serif. DM Serif Display keeps Playfair's high-contrast editorial
@@ -85,18 +86,8 @@ export default async function RootLayout({
   if (!isLocale(lang)) notFound()
   const dict = await getDictionary(lang)
 
-  // Organization (not LocalBusiness): TableFront sells worldwide and is not location-scoped.
-  const organizationSchema = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    name: "TableFront",
-    url: SITE_URL,
-    logo: `${SITE_URL}/logo-wordmark.png`,
-    description: dict.meta.home.description,
-    founder: { "@type": "Person", name: "Daniel Bota" },
-    knowsLanguage: ["en", "de", "pt", "fr"],
-    areaServed: "Worldwide",
-  }
+  // ProfessionalService with a service area (Algarve in person, PT/CH remote) — matches the Google Business Profile.
+  const schema = organizationSchema(lang, dict)
 
   return (
     <html
@@ -108,7 +99,7 @@ export default async function RootLayout({
         <CurrencyProvider defaultCurrency={defaultCurrencyForLocale[lang]}>{children}</CurrencyProvider>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
         {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
