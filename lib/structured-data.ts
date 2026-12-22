@@ -9,10 +9,23 @@ import type { Dictionary } from "@/lib/dictionaries/en"
 export const BUSINESS_EMAIL = "daniel@tablesfront.com"
 export const BUSINESS_PHONE = "+41 79 637 91 14"
 
+/** Office in Quarteira (by appointment only) — same address as the Google Business Profile. */
+export const OFFICE_ADDRESS = {
+  "@type": "PostalAddress",
+  streetAddress: "Rua do Nascente, Edifício Pico, Loja 12",
+  postalCode: "8125-202",
+  addressLocality: "Quarteira",
+  addressRegion: "Faro",
+  addressCountry: "PT",
+}
+
+/** The Google Business Profile (Maps place card). */
+export const GOOGLE_MAPS_URL = "https://maps.google.com/?cid=10290617381442387934"
+
 /**
- * Where we meet clients in person: the same ten Algarve areas as the Google
- * Business Profile, then the two markets we sell to remotely. Service-area
- * business — no street address is published (by appointment only).
+ * Where we meet clients: the office in Quarteira (by appointment only) plus
+ * the same ten Algarve areas as the Google Business Profile, then the two
+ * markets we sell to remotely.
  */
 const ALGARVE_AREAS = [
   "Quarteira",
@@ -55,9 +68,11 @@ export function organizationSchema(lang: Locale, dict: Dictionary) {
     email: BUSINESS_EMAIL,
     telephone: BUSINESS_PHONE,
     priceRange: "€€",
+    address: OFFICE_ADDRESS,
+    hasMap: GOOGLE_MAPS_URL,
     knowsLanguage: ["pt-PT", "en", "de", "fr"],
     areaServed,
-    sameAs: [INSTAGRAM_URL],
+    sameAs: [INSTAGRAM_URL, GOOGLE_MAPS_URL],
     potentialAction: {
       "@type": "ReserveAction",
       name: "Book a free call",

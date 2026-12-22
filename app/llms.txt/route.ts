@@ -1,7 +1,7 @@
 import { CALENDLY_URL, INSTAGRAM_URL, SITE_URL } from "@/lib/i18n/config"
 import { ONE_TIME_PLANS, MONTHLY_PLANS, type PlanData } from "@/lib/pricing-data"
 import { BUSINESS_PATH } from "@/lib/business"
-import { BUSINESS_EMAIL } from "@/lib/structured-data"
+import { BUSINESS_EMAIL, GOOGLE_MAPS_URL } from "@/lib/structured-data"
 import en from "@/lib/dictionaries/en"
 
 /**
@@ -26,7 +26,7 @@ function planLine(plan: PlanData) {
 export function GET() {
   const body = `# TableFront
 
-> TableFront builds websites for businesses that sell directly to customers — restaurants, bars and cafés, hotels and holiday rentals, salons, barbers and clinics, studios with group classes, and small producers and shops. Every site is built around one clear action (reserve, order, book or buy), goes live in 7 days from the materials received, and comes with a free homepage prototype before any commitment. Based in the Algarve, Portugal (Quarteira); meets clients in person in the Algarve by appointment only, and works remotely across Portugal and Switzerland. Sites in Portuguese (pt-PT), English, German and French.
+> TableFront builds websites for businesses that sell directly to customers — restaurants, bars and cafés, hotels and holiday rentals, salons, barbers and clinics, studios with group classes, and small producers and shops. Every site is built around one clear action (reserve, order, book or buy), goes live in 7 days from the materials received, and comes with a free homepage prototype before any commitment. Office in Quarteira, Algarve, Portugal; meets clients in person by appointment only, and works remotely across Portugal and Switzerland. Sites in Portuguese (pt-PT), English, German and French.
 
 ## What we do
 
@@ -62,7 +62,8 @@ Content changes are quoted as small updates on every plan. There is no money-bac
 - Email: ${BUSINESS_EMAIL}
 - Book a call: ${CALENDLY_URL}
 - Instagram: ${INSTAGRAM_URL}
-- In person: Algarve (Quarteira, Vilamoura, Loulé, Faro, Albufeira, Olhão, Tavira, Portimão, Lagoa, Lagos), by appointment only
+- Office (by appointment only): Rua do Nascente, Edifício Pico, Loja 12, 8125-202 Quarteira, Portugal — ${GOOGLE_MAPS_URL}
+- In person across the Algarve: Quarteira, Vilamoura, Loulé, Faro, Albufeira, Olhão, Tavira, Portimão, Lagoa, Lagos
 `
 
   return new Response(body, {
