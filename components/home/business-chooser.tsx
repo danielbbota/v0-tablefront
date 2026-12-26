@@ -25,11 +25,13 @@ export function BusinessChooser({ lang, dict }: { lang: Locale; dict: Dictionary
   return (
     <section id="business" className="scroll-mt-24 border-t border-border bg-background py-16 md:py-[clamp(2rem,5svh,5rem)]">
       <div className="mx-auto max-w-[1280px] px-6 lg:px-8">
-        <div className="reveal max-w-4xl">
+        <div className="reveal">
           <p className="eyebrow">{chooser.eyebrow}</p>
           <h2 className="mt-4 font-serif text-h1 font-medium text-heading text-balance">{chooser.headline}</h2>
           <p className="mt-4 text-body-lg text-muted-foreground">
-            {chooser.sub}{" "}
+            {chooser.sub}
+          </p>
+          <p className="mt-1 text-body-lg [hyphens:manual]">
             <a
               href={DEMOS_URL}
               target="_blank"
@@ -57,11 +59,14 @@ export function BusinessChooser({ lang, dict }: { lang: Locale; dict: Dictionary
                   className="group flex w-full flex-col rounded-lg border border-border bg-surface px-5 py-5 transition-colors duration-300 hover:border-brass"
                 >
                   <Icon className="h-6 w-6 text-primary-deep" strokeWidth={1.5} aria-hidden />
-                  <h3 className="mt-3 font-serif text-h3 font-medium text-heading">{labels[type]}</h3>
-                  <p className="mt-1.5 font-mono text-xs uppercase tracking-[0.12em] text-muted-foreground">
+                  <h3 className="mt-3 font-serif text-h3 font-medium text-heading md:[hyphens:manual]">{labels[type]}</h3>
+                  <p className="mt-1.5 font-mono text-xs uppercase tracking-[0.12em] text-muted-foreground md:[hyphens:manual]">
                     {item.examples}
                   </p>
-                  <p className="mt-3 text-[0.9375rem] leading-relaxed text-foreground/80">{item.body}</p>
+                  {/* German and French need word breaks to keep the five cards on one screen */}
+                  <p
+                    className={`mt-3 text-[0.9375rem] leading-relaxed text-foreground/80 ${lang === "de" || lang === "fr" ? "" : "md:[hyphens:manual]"}`}
+                  >{item.body}</p>
 
                   <div className="mt-auto pt-4">
                     <p className="sr-only">{chooser.platformLabel}</p>
