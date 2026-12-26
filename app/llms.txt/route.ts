@@ -1,4 +1,4 @@
-import { CALENDLY_URL, INSTAGRAM_URL, SITE_URL } from "@/lib/i18n/config"
+import { CALENDLY_URL, INSTAGRAM_URL, SITE_URL, WHATSAPP_URL } from "@/lib/i18n/config"
 import { ONE_TIME_PLANS, MONTHLY_PLANS, type PlanData } from "@/lib/pricing-data"
 import { BUSINESS_PATH } from "@/lib/business"
 import { BUSINESS_EMAIL, GOOGLE_MAPS_URL } from "@/lib/structured-data"
@@ -51,8 +51,8 @@ Content changes are quoted as small updates on every plan. There is no money-bac
 
 ## How it works
 
-1. Free 15–30 minute discovery call: ${CALENDLY_URL}
-2. Free homepage prototype, before any commitment
+1. Free homepage prototype, before any commitment — request it at ${SITE_URL}/en#free-prototype
+2. Free 15–30 minute call to agree the scope: ${CALENDLY_URL}
 3. Design and build — live on day 7 from the materials received
 4. Handover with team training and 30 days of support
 
@@ -61,6 +61,7 @@ Content changes are quoted as small updates on every plan. There is no money-bac
 - Website: ${SITE_URL} (also in Portuguese: ${SITE_URL}/pt, German: ${SITE_URL}/de, French: ${SITE_URL}/fr)
 - Email: ${BUSINESS_EMAIL}
 - Book a call: ${CALENDLY_URL}
+- WhatsApp: ${WHATSAPP_URL}
 - Instagram: ${INSTAGRAM_URL}
 - Office (by appointment only): Rua do Nascente, Edifício Pico, Loja 12, 8125-202 Quarteira, Portugal — ${GOOGLE_MAPS_URL}
 - In person across the Algarve: Quarteira, Vilamoura, Loulé, Faro, Albufeira, Olhão, Tavira, Portimão, Lagoa, Lagos

@@ -1,9 +1,10 @@
 import type { CSSProperties, ReactNode } from "react"
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
-import { APP_LOGIN_URL, CALENDLY_URL, type Locale } from "@/lib/i18n/config"
+import { APP_LOGIN_URL, type Locale } from "@/lib/i18n/config"
 import { BUSINESS_PATH, BUSINESS_TYPES, type BusinessType } from "@/lib/business"
 import { planById, type PlanId } from "@/lib/pricing-data"
+import { PrototypeButton } from "@/components/prototype/prototype-button"
 import { PlanPrice } from "@/components/business/plan-price"
 
 /**
@@ -30,6 +31,8 @@ export function SectionIntro({ eyebrow, headline, sub }: { eyebrow: string; head
 }
 
 export function PageHeader({
+  lang,
+  business,
   eyebrow,
   headline1,
   headline2,
@@ -40,6 +43,8 @@ export function PageHeader({
   login,
   demos,
 }: {
+  lang: Locale
+  business: BusinessType
   eyebrow: string
   headline1: string
   headline2: string
@@ -60,9 +65,9 @@ export function PageHeader({
       </h1>
       <p className="mt-6 max-w-2xl text-body-lg text-muted-foreground">{sub}</p>
       <div className="mt-10 flex flex-wrap items-center gap-4">
-        <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+        <PrototypeButton lang={lang} business={business} className="btn btn-primary max-sm:w-full max-sm:!px-4">
           {primaryLabel}
-        </a>
+        </PrototypeButton>
         <Link href={secondary.href} className="btn btn-outline">
           {secondary.label}
         </Link>
@@ -146,7 +151,7 @@ export function PlatformSection({
     <>
       <section id="platform" className={`scroll-mt-24 border-t border-border bg-surface ${SECTION}`}>
         <div className={WRAP}>
-          <div className="grid items-center gap-14 md:grid-cols-2 md:gap-12">
+          <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-12">
             <SectionIntro eyebrow={eyebrow} headline={headline} sub={sub} />
             <div className="reveal" style={{ "--reveal-delay": "120ms" } as CSSProperties}>
               {illustration}
@@ -180,12 +185,12 @@ export function FeatureCards({
       {features.map((feature, index) => (
         <article
           key={feature.title}
-          className={`reveal rounded-lg border border-border px-6 py-5 transition-colors duration-300 hover:border-brass/60 ${
+          className={`reveal min-w-0 rounded-lg border border-border px-6 py-5 transition-colors duration-300 hover:border-brass/60 ${
             tone === "surface" ? "bg-surface" : "bg-background"
           }`}
           style={{ "--reveal-delay": `${index * 90}ms` } as CSSProperties}
         >
-          <h3 className="font-serif text-h3 font-medium text-heading">{feature.title}</h3>
+          <h3 className="font-serif text-h3 font-medium text-heading hyphens-auto break-words">{feature.title}</h3>
           <p className="mt-2.5 text-[0.9375rem] leading-relaxed text-foreground/80">{feature.body}</p>
         </article>
       ))}
@@ -299,7 +304,7 @@ export function ExitSection({
   current,
   title,
   sub,
-  callLabel,
+  ctaLabel,
   pricingLabel,
   otherTitle,
   businessLabels,
@@ -308,7 +313,7 @@ export function ExitSection({
   current: BusinessType
   title: string
   sub: string
-  callLabel: string
+  ctaLabel: string
   pricingLabel: string
   otherTitle: string
   businessLabels: Record<BusinessType, string>
@@ -319,9 +324,9 @@ export function ExitSection({
         <p className="font-serif text-h2 font-medium text-cream">{title}</p>
         <p className="mt-2 text-cream/70">{sub}</p>
         <div className="mt-7 flex flex-wrap items-center justify-center gap-4">
-          <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-on-dark">
-            {callLabel}
-          </a>
+          <PrototypeButton lang={lang} business={current} className="btn btn-on-dark">
+            {ctaLabel}
+          </PrototypeButton>
           <Link
             href={`/${lang}/pricing`}
             className="btn border border-cream/30 text-cream hover:border-brass hover:text-brass"

@@ -1,4 +1,4 @@
-import { CALENDLY_URL, INSTAGRAM_URL, SITE_URL, defaultCurrencyForLocale, type Locale } from "@/lib/i18n/config"
+import { BUSINESS_PHONE, CALENDLY_URL, INSTAGRAM_URL, SITE_URL, defaultCurrencyForLocale, type Locale } from "@/lib/i18n/config"
 import { PLANS } from "@/lib/pricing-data"
 import type { Dictionary } from "@/lib/dictionaries/en"
 
@@ -7,7 +7,6 @@ import type { Dictionary } from "@/lib/dictionaries/en"
  * (name, phone, website) — search engines and AI assistants cross-check them.
  */
 export const BUSINESS_EMAIL = "daniel@tablesfront.com"
-export const BUSINESS_PHONE = "+41 79 637 91 14"
 
 /** Office in Quarteira (by appointment only) — same address as the Google Business Profile. */
 export const OFFICE_ADDRESS = {

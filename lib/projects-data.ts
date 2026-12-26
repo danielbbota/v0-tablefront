@@ -4,7 +4,7 @@
  * translate. The homepage section renders a single feature while there is one
  * entry and switches to a grid once there are more.
  */
-export type ProjectId = "aconchego"
+export type ProjectId = "girassol" | "aconchego"
 
 export type Vertical = "hospitality" | "beauty" | "shops"
 
@@ -20,6 +20,15 @@ export interface ProjectData {
 }
 
 export const PROJECTS: ProjectData[] = [
+  {
+    id: "girassol",
+    name: "Restaurante Girassol",
+    url: "https://www.girassolquarteira.pt",
+    image: "/images/projects/girassol-quarteira.webp",
+    width: 2000,
+    height: 1126,
+    vertical: "hospitality",
+  },
   {
     id: "aconchego",
     name: "Aconchego Dry Gin",

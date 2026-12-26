@@ -66,11 +66,9 @@ const business = {
     oneTime: "one-time",
     contract: "12-month contract",
     pricingCta: "See all plans",
-    ctaCall: "Book a free call",
-    ctaPrototype: "Get a free prototype",
     loginHint: "Already a client?",
     loginCta: "Log in to your dashboard",
-    exitCall: "Book a free call",
+    exitPrototype: "Get my free prototype",
     exitPricing: "See pricing",
     otherTitle: "Not your kind of business?",
   },
@@ -189,7 +187,7 @@ const business = {
         ],
       },
       exitTitle: "Want to see it with your own rooms?",
-      exitSub: "Book a call and we will walk you through the calendar and the widget.",
+      exitSub: "Ask for a free prototype and see the homepage we would build for you.",
       mock: {
         widgetTitle: "Book your stay",
         checkIn: "Check-in",
@@ -325,7 +323,7 @@ const business = {
         ],
       },
       exitTitle: "Want to see it with your own services?",
-      exitSub: "Book a call and we will show you the calendar and the widget.",
+      exitSub: "Ask for a free prototype and see the homepage we would build for you.",
       mock: {
         widgetTitle: "Book an appointment",
         service: "Service",
@@ -459,7 +457,7 @@ const business = {
         ],
       },
       exitTitle: "Want to see it with your own timetable?",
-      exitSub: "Book a call and we will show you the dashboard and the widget.",
+      exitSub: "Ask for a free prototype and see the homepage we would build for you.",
       mock: {
         widgetTitle: "Sign up for a class",
         day: "Tue 18 Nov",
@@ -595,7 +593,7 @@ const business = {
         ],
       },
       exitTitle: "Want to see your products in a shop of your own?",
-      exitSub: "Book a call, or ask for a free prototype first.",
+      exitSub: "Ask for a free prototype and see the homepage we would build for you.",
       mock: {
         shopName: "Atelier Vida",
         products: [

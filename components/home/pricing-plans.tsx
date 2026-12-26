@@ -3,7 +3,8 @@
 import type { CSSProperties } from "react"
 import Link from "next/link"
 import { ArrowRight, Check } from "lucide-react"
-import { CALENDLY_URL, formatPrice, type Locale } from "@/lib/i18n/config"
+import { formatPrice, type Locale } from "@/lib/i18n/config"
+import { PrototypeButton } from "@/components/prototype/prototype-button"
 import { useCurrency } from "@/lib/currency-context"
 import { BUSINESS_PATH, type BusinessType } from "@/lib/business"
 import { MONTHLY_PLANS, ONE_TIME_PLANS, type PlanData } from "@/lib/pricing-data"
@@ -50,14 +51,13 @@ function PlanCard({ plan, dict, lang, index }: { plan: PlanData; dict: PlansDict
         ))}
       </ul>
 
-      <a
-        href={CALENDLY_URL}
-        target="_blank"
-        rel="noopener noreferrer"
+      <PrototypeButton
+        lang={lang}
+        plan={copy.label}
         className={`btn mt-6 !px-5 !py-3 ${plan.highlight ? "btn-primary" : "btn-outline"}`}
       >
         {dict.cta}
-      </a>
+      </PrototypeButton>
     </article>
   )
 }

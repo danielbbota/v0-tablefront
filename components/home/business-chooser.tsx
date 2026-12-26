@@ -5,7 +5,7 @@ import type { Locale } from "@/lib/i18n/config"
 import { BUSINESS_PATH, BUSINESS_TYPES, DEMOS_URL, type BusinessType } from "@/lib/business"
 import type { Dictionary } from "@/lib/dictionaries/en"
 
-const ICONS: Record<BusinessType, typeof BedDouble> = {
+export const BUSINESS_ICONS: Record<BusinessType, typeof BedDouble> = {
   restaurants: UtensilsCrossed,
   stays: BedDouble,
   beauty: Scissors,
@@ -45,7 +45,7 @@ export function BusinessChooser({ lang, dict }: { lang: Locale; dict: Dictionary
         <ul className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
           {BUSINESS_TYPES.map((type, index) => {
             const item = chooser.items[type]
-            const Icon = ICONS[type]
+            const Icon = BUSINESS_ICONS[type]
             return (
               <li
                 key={type}

@@ -62,11 +62,9 @@ const business: BusinessDict = {
     oneTime: "einmalig",
     contract: "12-Monats-Vertrag",
     pricingCta: "Alle Pakete ansehen",
-    ctaCall: "Kostenloses Gespräch buchen",
-    ctaPrototype: "Gratis-Prototyp erhalten",
     loginHint: "Bereits Kunde?",
     loginCta: "Im Dashboard anmelden",
-    exitCall: "Kostenloses Gespräch buchen",
+    exitPrototype: "Gratis-Prototyp anfordern",
     exitPricing: "Preise ansehen",
     otherTitle: "Nicht Ihre Art von Betrieb?",
   },
@@ -185,7 +183,7 @@ const business: BusinessDict = {
         ],
       },
       exitTitle: "Möchten Sie es mit Ihren eigenen Zimmern sehen?",
-      exitSub: "Buchen Sie ein Gespräch, und wir zeigen Ihnen den Kalender und das Widget.",
+      exitSub: "Fordern Sie einen Gratis-Prototyp an und sehen Sie die Startseite, die wir für Sie bauen würden.",
       mock: {
         widgetTitle: "Aufenthalt buchen",
         checkIn: "Anreise",
@@ -321,7 +319,7 @@ const business: BusinessDict = {
         ],
       },
       exitTitle: "Möchten Sie es mit Ihren eigenen Leistungen sehen?",
-      exitSub: "Buchen Sie ein Gespräch, und wir zeigen Ihnen den Kalender und das Widget.",
+      exitSub: "Fordern Sie einen Gratis-Prototyp an und sehen Sie die Startseite, die wir für Sie bauen würden.",
       mock: {
         widgetTitle: "Termin buchen",
         service: "Leistung",
@@ -455,7 +453,7 @@ const business: BusinessDict = {
         ],
       },
       exitTitle: "Möchten Sie es mit Ihrem eigenen Stundenplan sehen?",
-      exitSub: "Buchen Sie ein Gespräch, und wir zeigen Ihnen das Dashboard und das Widget.",
+      exitSub: "Fordern Sie einen Gratis-Prototyp an und sehen Sie die Startseite, die wir für Sie bauen würden.",
       mock: {
         widgetTitle: "Für einen Kurs anmelden",
         day: "Di 18. Nov.",
@@ -591,7 +589,7 @@ const business: BusinessDict = {
         ],
       },
       exitTitle: "Möchten Sie Ihre Produkte in Ihrem eigenen Shop sehen?",
-      exitSub: "Buchen Sie ein Gespräch, oder fordern Sie zuerst einen Gratis-Prototyp an.",
+      exitSub: "Fordern Sie einen Gratis-Prototyp an und sehen Sie die Startseite, die wir für Sie bauen würden.",
       mock: {
         shopName: "Atelier Vida",
         products: [

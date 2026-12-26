@@ -7,12 +7,12 @@ import { usePathname } from "next/navigation"
 import { Menu, X, ChevronDown } from "lucide-react"
 import {
   APP_LOGIN_URL,
-  CALENDLY_URL,
   currencies,
   localeNames,
   locales,
   type Locale,
 } from "@/lib/i18n/config"
+import { PrototypeButton } from "@/components/prototype/prototype-button"
 import { BUSINESS_PATH, BUSINESS_TYPES, type BusinessType } from "@/lib/business"
 import { useCurrency } from "@/lib/currency-context"
 import type { Dictionary } from "@/lib/dictionaries/en"
@@ -120,9 +120,9 @@ export function Navigation({
         isScrolled ? "border-b border-border" : ""
       }`}
     >
-      <div className="mx-auto flex h-18 max-w-[1280px] items-center justify-between gap-8 px-6 py-4 lg:px-8">
+      <div className="mx-auto flex h-18 max-w-[1280px] items-center justify-between gap-3 px-4 py-4 sm:px-6 lg:px-8">
         <Link href={`/${lang}`} aria-label={dict.homeLabel} className="shrink-0">
-          <Wordmark className="text-[1.625rem] md:text-[1.75rem]" />
+          <Wordmark className="text-[1.25rem] sm:text-[1.625rem] md:text-[1.75rem]" />
         </Link>
 
         {/* Desktop — xl breakpoint: DE/FR/PT labels need the room */}
@@ -210,28 +210,34 @@ export function Navigation({
             {dict.login}
           </a>
 
-          <a
-            href={CALENDLY_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-primary whitespace-nowrap !px-5 !py-3"
-          >
-            {dict.bookCall}
-          </a>
+          <PrototypeButton lang={lang} className="btn btn-primary whitespace-nowrap !px-5 !py-3">
+            {dict.getPrototype}
+          </PrototypeButton>
         </div>
 
-        {/* Mobile trigger */}
-        <button
-          ref={mobileTriggerRef}
-          type="button"
-          className="text-heading xl:hidden"
-          onClick={() => setIsMobileOpen(!isMobileOpen)}
-          aria-expanded={isMobileOpen}
-          aria-controls="mobile-nav-panel"
-          aria-label={isMobileOpen ? dict.closeMenu : dict.openMenu}
-        >
-          {isMobileOpen ? <X className="h-6 w-6" aria-hidden /> : <Menu className="h-6 w-6" aria-hidden />}
-        </button>
+        {/* Mobile: the action stays in view next to the menu (the narrowest phones find it inside the menu) */}
+        <div className="flex items-center gap-3 xl:hidden">
+          <PrototypeButton
+            lang={lang}
+            onOpen={() => setIsMobileOpen(false)}
+            className="btn btn-primary hidden whitespace-nowrap !px-3.5 !py-3 !text-[0.6875rem] !tracking-normal min-[375px]:inline-flex sm:!px-5 sm:!text-xs"
+          >
+            {dict.getPrototype}
+          </PrototypeButton>
+
+          {/* Mobile trigger */}
+          <button
+            ref={mobileTriggerRef}
+            type="button"
+            className="-m-2 p-2 text-heading"
+            onClick={() => setIsMobileOpen(!isMobileOpen)}
+            aria-expanded={isMobileOpen}
+            aria-controls="mobile-nav-panel"
+            aria-label={isMobileOpen ? dict.closeMenu : dict.openMenu}
+          >
+            {isMobileOpen ? <X className="h-6 w-6" aria-hidden /> : <Menu className="h-6 w-6" aria-hidden />}
+          </button>
+        </div>
       </div>
 
       {/* Mobile panel */}
@@ -291,12 +297,9 @@ export function Navigation({
           </div>
 
           <div className="mt-6 flex flex-col gap-3">
-            <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
-              {dict.bookCall}
-            </a>
-            <Link href={`/${lang}#free-prototype`} onClick={() => setIsMobileOpen(false)} className="btn btn-outline">
+            <PrototypeButton lang={lang} onOpen={() => setIsMobileOpen(false)} className="btn btn-primary">
               {dict.getPrototype}
-            </Link>
+            </PrototypeButton>
             <a href={APP_LOGIN_URL} className="btn btn-outline">
               {dict.login}
             </a>

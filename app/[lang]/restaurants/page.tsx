@@ -6,6 +6,7 @@ import { languageAlternates, openGraphFor } from "@/lib/seo"
 import { BUSINESS_PATH, BUSINESS_PLANS, demoUrls } from "@/lib/business"
 import { Navigation } from "@/components/site/navigation"
 import { Footer } from "@/components/site/footer"
+import { Calculator } from "@/components/home/calculator"
 import { RevealInit } from "@/components/site/reveal-init"
 import { DemoVideo } from "@/components/reservations/demo-video"
 import { demoLinks } from "@/components/business/business-page"
@@ -62,13 +63,15 @@ export default async function RestaurantsPage({ params }: { params: Promise<{ la
       <Navigation lang={lang} dict={dict.nav} business={labels} />
       <main className="bg-background">
         <PageHeader
+          lang={lang}
+          business="restaurants"
           eyebrow={t.eyebrow}
           headline1={t.headline1}
           headline2={t.headline2}
           sub={t.sub}
           strip={t.strip}
-          primaryLabel={t.ctaPrimary}
-          secondary={{ href: `/${lang}#free-prototype`, label: common.ctaPrototype }}
+          primaryLabel={dict.prototype.forBusiness.restaurants}
+          secondary={{ href: `/${lang}/pricing`, label: t.ctaSecondary }}
           login={{ hint: t.loginHint, cta: t.loginCta }}
           demos={demoLinks("restaurants", lang, dict.business.demos)}
         />
@@ -95,6 +98,8 @@ export default async function RestaurantsPage({ params }: { params: Promise<{ la
 
         <OwnSection eyebrow={t.own.eyebrow} headline={t.own.headline} points={t.own.points} />
 
+        <Calculator lang={lang} dict={dict.calculator} business="restaurants" />
+
         <GetSection
           lang={lang}
           eyebrow={t.pricing.eyebrow}
@@ -113,7 +118,7 @@ export default async function RestaurantsPage({ params }: { params: Promise<{ la
           current="restaurants"
           title={t.exitTitle}
           sub={t.exitSub}
-          callLabel={t.exitCall}
+          ctaLabel={t.exitPrototype}
           pricingLabel={t.exitPricing}
           otherTitle={common.otherTitle}
           businessLabels={labels}
