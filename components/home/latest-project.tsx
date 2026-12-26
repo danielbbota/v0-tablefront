@@ -13,16 +13,16 @@ export function LatestProject({ dict }: { dict: Dictionary["latestProject"] }) {
   const isGrid = PROJECTS.length > 1
 
   return (
-    <section id="work" className="scroll-mt-24 bg-background py-16 md:py-[clamp(3rem,8svh,5rem)]">
+    <section id="work" className="scroll-mt-24 bg-background py-16 md:py-[clamp(2.25rem,6svh,5rem)]">
       <div className="mx-auto max-w-[1280px] px-6 lg:px-8">
-        <div className="reveal max-w-4xl">
+        <div className={isGrid ? "reveal" : "reveal max-w-4xl"}>
           <p className="eyebrow">{isGrid ? dict.eyebrowPlural : dict.eyebrow}</p>
           <h2 className="mt-4 font-serif text-h1 font-medium text-heading text-balance">{dict.headline}</h2>
           <p className="mt-4 text-body-lg text-muted-foreground">{dict.sub}</p>
-          <span className="draw-rule mt-5 w-24" aria-hidden />
+          {!isGrid && <span className="draw-rule mt-5 w-24" aria-hidden />}
         </div>
 
-        <div className={isGrid ? "mt-8 grid gap-10 md:grid-cols-2" : "mt-10"}>
+        <div className={isGrid ? "mt-8 grid gap-10 md:mt-6 md:grid-cols-2" : "mt-10"}>
           {PROJECTS.map((project, index) => {
             const copy = dict.projects[project.id]
             return (
@@ -44,11 +44,11 @@ export function LatestProject({ dict }: { dict: Dictionary["latestProject"] }) {
                     width={project.width}
                     height={project.height}
                     sizes={isGrid ? "(min-width: 768px) 50vw, 100vw" : "(min-width: 768px) 58vw, 100vw"}
-                    className={`h-auto w-full ${isGrid ? "md:max-h-[30svh]" : "md:max-h-[56svh]"} object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.02]`}
+                    className="h-auto w-full transition-transform duration-700 ease-out group-hover:scale-[1.02]"
                   />
                 </a>
 
-                <div className={isGrid ? "mt-5" : ""}>
+                <div className={isGrid ? "mt-4" : "flex flex-col items-start"}>
                   <ul className="flex flex-wrap gap-2">
                     {copy.tags.map((tag) => (
                       <li
@@ -59,17 +59,20 @@ export function LatestProject({ dict }: { dict: Dictionary["latestProject"] }) {
                       </li>
                     ))}
                   </ul>
-                  <h3 className={`font-serif font-medium text-heading ${isGrid ? "mt-3 text-h3" : "mt-5 text-h2"}`}>{project.name}</h3>
+                  {/* In the grid, name and link share a row so the whole screenshot fits one screen */}
+                  <div className={isGrid ? "mt-3 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2" : "contents"}>
+                    <h3 className={`font-serif font-medium text-heading ${isGrid ? "text-h3" : "mt-5 text-h2"}`}>{project.name}</h3>
+                    <a
+                      href={project.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`link-brass inline-flex items-center gap-2 font-mono text-label uppercase text-heading ${isGrid ? "" : "order-last mt-7"}`}
+                    >
+                      {dict.visit}
+                      <ArrowUpRight className="h-4 w-4 text-brass" aria-hidden />
+                    </a>
+                  </div>
                   <p className={`text-foreground/80 ${isGrid ? "mt-2 leading-normal" : "mt-4 text-body-lg leading-relaxed"}`}>{copy.blurb}</p>
-                  <a
-                    href={project.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className={`link-brass inline-flex items-center gap-2 font-mono text-label uppercase text-heading ${isGrid ? "mt-4" : "mt-7"}`}
-                  >
-                    {dict.visit}
-                    <ArrowUpRight className="h-4 w-4 text-brass" aria-hidden />
-                  </a>
                 </div>
               </article>
             )
