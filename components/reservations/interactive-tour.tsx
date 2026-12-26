@@ -235,7 +235,7 @@ export function InteractiveTour({ dict, demoHref }: { dict: Tour; demoHref?: str
           <p className="mt-3 text-[0.9375rem] leading-relaxed text-foreground/80">{current.body1}</p>
           <p className="mt-3 text-[0.9375rem] leading-relaxed text-foreground/80">{current.body2}</p>
           <div className="mt-5 border-l-2 border-brass pl-4">
-            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-brass">{current.tryLabel}</p>
+            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-primary-deep">{current.tryLabel}</p>
             <p className="mt-1 text-sm leading-relaxed text-heading">{current.tryText}</p>
           </div>
           <div className="mt-6 flex flex-wrap gap-3">
@@ -329,7 +329,7 @@ export function InteractiveTour({ dict, demoHref }: { dict: Tour; demoHref?: str
                               <span className="col-span-3 text-xs text-muted-foreground">{dict.widget.noSlots}</span>
                             )}
                           </div>
-                          <label htmlFor="tour-name" className="mb-1.5 mt-2.5 block text-xs font-semibold text-heading/60">
+                          <label htmlFor="tour-name" className="mb-1.5 mt-2.5 block text-xs font-semibold text-heading/75">
                             {dict.widget.name}
                           </label>
                           <input
@@ -339,7 +339,7 @@ export function InteractiveTour({ dict, demoHref }: { dict: Tour; demoHref?: str
                             autoComplete="off"
                             className="min-h-[42px] w-full rounded-[10px] border border-border bg-white px-3 py-2.5 text-sm text-heading"
                           />
-                          <label htmlFor="tour-phone" className="mb-1.5 mt-2.5 block text-xs font-semibold text-heading/60">
+                          <label htmlFor="tour-phone" className="mb-1.5 mt-2.5 block text-xs font-semibold text-heading/75">
                             {dict.widget.phone}
                           </label>
                           <input
@@ -453,13 +453,13 @@ export function InteractiveTour({ dict, demoHref }: { dict: Tour; demoHref?: str
                               >
                                 <div className="min-w-0 text-sm">
                                   <b className="font-semibold text-heading">{b.name}</b>
-                                  <em className="ml-1 not-italic text-heading/50">× {b.party}</em>
+                                  <em className="ml-1 not-italic text-heading/75">× {b.party}</em>
                                   {b.table && (
                                     <span className="ml-1.5 rounded-md bg-surface px-1.5 py-px text-[11px] font-bold text-heading/70">
                                       {dict.dash.table} {b.table}
                                     </span>
                                   )}
-                                  <small className="mt-0.5 block text-xs text-heading/50">
+                                  <small className="mt-0.5 block text-xs text-heading/75">
                                     {b.phone}
                                     {b.note ? ` · ${b.note}` : ""}
                                   </small>
@@ -494,7 +494,7 @@ export function InteractiveTour({ dict, demoHref }: { dict: Tour; demoHref?: str
                 <div className="grid gap-4 p-4 md:p-5 xl:grid-cols-[minmax(0,250px)_minmax(0,1fr)]">
                   <div className="grid content-start gap-3">
                     <div className="rounded-2xl border border-border bg-white p-4">
-                      <p className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-heading/50">{dict.dash.walkIn}</p>
+                      <p className="font-mono text-[11px] font-bold uppercase tracking-[0.1em] text-heading/75">{dict.dash.walkIn}</p>
                       <div className="mt-2.5 flex items-center justify-between gap-2">
                         <div className="flex items-center gap-2">
                           <Stepper label={dict.widget.fewer} disabled={walkN <= 1} onClick={() => setWalkN((n) => Math.max(1, n - 1))}>
@@ -517,7 +517,7 @@ export function InteractiveTour({ dict, demoHref }: { dict: Tour; demoHref?: str
                     <div className="overflow-hidden rounded-2xl border border-border bg-white">
                       <div className="flex items-baseline justify-between border-b border-border bg-surface/50 px-4 py-2">
                         <b className="font-serif font-medium text-heading">{dict.dash.tonight}</b>
-                        <span className="text-xs text-heading/50">
+                        <span className="text-xs text-heading/75">
                           {active.length} {dict.dash.bookings}
                         </span>
                       </div>
@@ -545,8 +545,8 @@ export function InteractiveTour({ dict, demoHref }: { dict: Tour; demoHref?: str
                             />
                             <span className="min-w-0 flex-1 text-sm">
                               <b className="font-semibold text-heading">{b.name}</b>
-                              <em className="ml-1 not-italic text-heading/50">× {b.party}</em>
-                              <small className={`mt-0.5 block text-xs ${b.table ? "text-heading/50" : "font-semibold text-primary-deep"}`}>
+                              <em className="ml-1 not-italic text-heading/75">× {b.party}</em>
+                              <small className={`mt-0.5 block text-xs ${b.table ? "text-heading/75" : "font-semibold text-primary-deep"}`}>
                                 {b.time} · {b.table ? `${dict.dash.table} ${b.table}` : dict.dash.noTable}
                               </small>
                             </span>
@@ -564,7 +564,7 @@ export function InteractiveTour({ dict, demoHref }: { dict: Tour; demoHref?: str
                         20:00
                       </span>
                     </div>
-                    <ul className="my-2.5 flex flex-wrap gap-3 text-xs text-heading/65">
+                    <ul className="my-2.5 flex flex-wrap gap-3 text-xs text-heading/75">
                       {(["free", "reserved", "arrived", "seated", "no_show"] as const).map((s, i) => (
                         <li key={s} className="flex items-center gap-1.5">
                           <i className="h-3 w-3 rounded-full border-[2.5px]" style={{ borderColor: COL[s][1], background: COL[s][0] }} />
@@ -606,7 +606,7 @@ export function InteractiveTour({ dict, demoHref }: { dict: Tour; demoHref?: str
                           <circle cx="25" cy="25" r="25" fill="#4A7C4E" opacity=".25" />
                           <circle cx="25" cy="25" r="12" fill="#4A7C4E" opacity=".6" />
                         </g>
-                        <text x="560" y="480" textAnchor="middle" fontSize="16" fill="#8A7F6A" fontWeight="600" letterSpacing="1">
+                        <text x="560" y="480" textAnchor="middle" fontSize="16" fill="#6B5F4B" fontWeight="600" letterSpacing="1">
                           {dict.dash.room}
                         </text>
                         {TABLES.map((t) => {
@@ -659,7 +659,7 @@ export function InteractiveTour({ dict, demoHref }: { dict: Tour; demoHref?: str
                               <text x={t.w / 2} y={t.h / 2 - 2} textAnchor="middle" fontSize="20" fontWeight="700" fill={tx}>
                                 {t.id}
                               </text>
-                              <text x={t.w / 2} y={t.h / 2 + 18} textAnchor="middle" fontSize="12" fill={b ? tx : "#8A7F6A"} opacity=".9">
+                              <text x={t.w / 2} y={t.h / 2 + 18} textAnchor="middle" fontSize="12" fill={b ? tx : "#6B5F4B"} opacity=".9">
                                 {sub}
                               </text>
                             </g>
@@ -682,7 +682,7 @@ export function InteractiveTour({ dict, demoHref }: { dict: Tour; demoHref?: str
 
 function WidgetLabel({ id, children }: { id: string; children: React.ReactNode }) {
   return (
-    <span id={id} className="mb-1.5 mt-2.5 block text-xs font-semibold text-heading/60">
+    <span id={id} className="mb-1.5 mt-2.5 block text-xs font-semibold text-heading/75">
       {children}
     </span>
   )
@@ -799,7 +799,7 @@ function AppNav({ items, active }: { items: string[]; active: number }) {
       {items.map((item, i) => (
         <span
           key={item}
-          className={`rounded-full px-3 py-1.5 text-[13px] ${i === active ? "bg-espresso text-cream" : "text-heading/60"}`}
+          className={`rounded-full px-3 py-1.5 text-[13px] ${i === active ? "bg-espresso text-cream" : "text-heading/75"}`}
         >
           {item}
         </span>

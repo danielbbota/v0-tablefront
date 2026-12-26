@@ -62,11 +62,9 @@ const business: BusinessDict = {
     oneTime: "pagamento único",
     contract: "Contrato de 12 meses",
     pricingCta: "Ver todos os planos",
-    ctaCall: "Agendar chamada gratuita",
-    ctaPrototype: "Receber protótipo grátis",
     loginHint: "Já é cliente?",
     loginCta: "Entrar no painel",
-    exitCall: "Agendar chamada gratuita",
+    exitPrototype: "Quero o meu protótipo grátis",
     exitPricing: "Ver preços",
     otherTitle: "Não é o seu tipo de negócio?",
   },
@@ -185,7 +183,7 @@ const business: BusinessDict = {
         ],
       },
       exitTitle: "Quer vê-lo com os seus próprios quartos?",
-      exitSub: "Agende uma chamada e mostramos-lhe o calendário e o widget.",
+      exitSub: "Peça um protótipo grátis e veja a página inicial que faríamos para si.",
       mock: {
         widgetTitle: "Reservar estadia",
         checkIn: "Entrada",
@@ -321,7 +319,7 @@ const business: BusinessDict = {
         ],
       },
       exitTitle: "Quer vê-lo com os seus próprios serviços?",
-      exitSub: "Agende uma chamada e mostramos-lhe o calendário e o widget.",
+      exitSub: "Peça um protótipo grátis e veja a página inicial que faríamos para si.",
       mock: {
         widgetTitle: "Fazer marcação",
         service: "Serviço",
@@ -455,7 +453,7 @@ const business: BusinessDict = {
         ],
       },
       exitTitle: "Quer vê-lo com o seu próprio horário?",
-      exitSub: "Agende uma chamada e mostramos-lhe o painel e o widget.",
+      exitSub: "Peça um protótipo grátis e veja a página inicial que faríamos para si.",
       mock: {
         widgetTitle: "Inscrever-me numa aula",
         day: "Ter 18 nov",
@@ -591,7 +589,7 @@ const business: BusinessDict = {
         ],
       },
       exitTitle: "Quer ver os seus produtos numa loja só sua?",
-      exitSub: "Agende uma chamada, ou peça primeiro um protótipo grátis.",
+      exitSub: "Peça um protótipo grátis e veja a página inicial que faríamos para si.",
       mock: {
         shopName: "Atelier Vida",
         products: [

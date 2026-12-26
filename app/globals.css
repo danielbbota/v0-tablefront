@@ -5,40 +5,46 @@
 
 :root {
   /* ——— TableFront editorial light system ———
-     Cream canvas, espresso contrast, terracotta action, brass detail. */
-  --background: #F5EFE0;        /* cream canvas */
-  --surface: #EDE8DC;           /* raised / alternating sections, cards */
-  --espresso: #1A1208;          /* rare contrast panel */
-  --foreground: #1E1E1E;        /* primary text */
-  --heading: #241808;           /* espresso-leaning headings */
-  --muted-foreground: #6B5F4B;  /* supporting text — AA on cream */
+     Ivory canvas, turquoise action, terracotta headline accents, ochre detail. */
+  --background: #FDF9EF;        /* ivory canvas */
+  --surface: #F6EFDF;           /* raised / alternating sections, cards */
+  --espresso: #3A2015;          /* rare contrast panel */
+  --foreground: #2E211A;        /* primary text */
+  --heading: #3A2015;           /* espresso-leaning headings */
+  --muted-foreground: #705846;  /* supporting text — AA on cream */
 
-  /* Action — terracotta. Deep variant is the accessible fill for small button labels. */
-  --primary: #B85C38;
-  --primary-deep: #A14E2D;
-  --primary-deeper: #8C4225;
-  --primary-foreground: #F5EFE0;
+  /* Accents — terracotta for large headline words, deep turquoise for labels, links and icons. */
+  --primary: #B9552B;
+  --primary-deep: #00707A;
+  --primary-deeper: #00575F;
+  --primary-foreground: #FFFFFF;
 
-  /* Detail — brass. Borders, underlines, active states only. Never small text on cream. */
-  --brass: #C9954A;
+  /* Detail — ochre. Borders, underlines, active states only. Never small text on ivory. */
+  --brass: #DD9348;
 
-  --border: #DDD3BE;
-  --border-strong: #C9BCA0;
+  --border: #ECE3D0;
+  --border-strong: #D2C5AB;
 
   /* shadcn/ui compatibility tokens */
-  --card: #EDE8DC;
-  --card-foreground: #1E1E1E;
-  --popover: #F5EFE0;
-  --popover-foreground: #1E1E1E;
-  --secondary: #C9954A;
-  --secondary-foreground: #1A1208;
-  --muted: #EDE8DC;
-  --accent: #C9954A;
-  --accent-foreground: #1A1208;
+  --card: #F6EFDF;
+  --card-foreground: #2E211A;
+  --popover: #FDF9EF;
+  --popover-foreground: #2E211A;
+  --secondary: #DD9348;
+  --secondary-foreground: #3A2015;
+  --muted: #F6EFDF;
+  --accent: #DD9348;
+  --accent-foreground: #3A2015;
   --destructive: oklch(0.45 0.2 27);
-  --destructive-foreground: #F5EFE0;
-  --input: #EDE8DC;
-  --ring: #C9954A;
+  --destructive-foreground: #FDF9EF;
+  --input: #F6EFDF;
+  --ring: #00707A;
+
+  /* Button fill — bright turquoise under a dark label. Fill only: never small text on ivory. */
+  --action: #14B8B8;
+  --action-hover: #0FA3A3;
+  --action-foreground: #2B160D;
+  --action-soft: #14B8B8; /* fills inside the hero showcase */
 
   --radius: 0.75rem; /* 12px — cards & images. Buttons/pills are fully rounded. */
 }
@@ -53,7 +59,7 @@
   --color-espresso: var(--espresso);
   --color-foreground: var(--foreground);
   --color-heading: var(--heading);
-  --color-cream: #F5EFE0;
+  --color-cream: #FDF9EF;
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
   --color-popover: var(--popover);
@@ -149,9 +155,9 @@
     color: var(--primary-deep);
   }
 
-  /* Pill buttons — terracotta action, single-accent discipline */
+  /* Pill buttons — turquoise action, single-accent discipline */
   .btn {
-    @apply inline-flex items-center justify-center gap-2 rounded-full font-mono uppercase;
+    @apply inline-flex items-center justify-center gap-2 rounded-full text-center font-mono uppercase;
     font-size: 0.8125rem;
     letter-spacing: 0.08em;
     font-weight: 700;
@@ -159,11 +165,11 @@
     transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
   }
   .btn-primary {
-    background: var(--primary-deep);
-    color: var(--primary-foreground);
+    background: var(--action);
+    color: var(--action-foreground);
   }
   .btn-primary:hover {
-    background: var(--primary-deeper);
+    background: var(--action-hover);
   }
   .btn-outline {
     border: 1px solid var(--border-strong);
@@ -193,6 +199,70 @@
   }
   .link-brass:hover {
     background-size: 100% 1px;
+  }
+
+  /* Azulejo band — a thin decorative strip of original tiles */
+  .azulejo-band {
+    height: 44px;
+    border-top: 2px solid var(--action);
+    background: url("/images/azulejo.svg") 50% 2px / 40px repeat-x;
+  }
+  @media (min-width: 768px) {
+    .azulejo-band {
+      height: 60px;
+      background-position: 50% 2px;
+      background-size: 56px;
+    }
+  }
+
+  /* Calculator sliders laid with azulejos: the covered part of the track shows
+     the tiles, the rest stays plain. --fill (0–1) comes from the markup. */
+  .calc-range {
+    --thumb: 22px;
+    --edge: calc(var(--thumb) / 2 + var(--fill, 0) * (100% - var(--thumb)));
+    --track:
+      linear-gradient(to right, transparent var(--edge), var(--background) var(--edge)),
+      url("/images/azulejo.svg") 0 50% / 16px repeat-x;
+    display: block;
+    height: var(--thumb);
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+  }
+  .calc-range::-webkit-slider-runnable-track {
+    height: 10px;
+    border-radius: 999px;
+    background: var(--track);
+    box-shadow: 0 0 0 1px var(--primary-deep);
+  }
+  .calc-range::-moz-range-track {
+    height: 10px;
+    border-radius: 999px;
+    background: var(--track);
+    box-shadow: 0 0 0 1px var(--primary-deep);
+  }
+  .calc-range::-webkit-slider-thumb {
+    appearance: none;
+    width: var(--thumb);
+    height: var(--thumb);
+    margin-top: -6px;
+    border: 3px solid #ffffff;
+    border-radius: 999px;
+    background: var(--primary-deep);
+    box-shadow: 0 0 0 1.5px var(--primary-deep), 0 4px 10px -2px rgb(58 32 21 / 0.35);
+  }
+  .calc-range::-moz-range-thumb {
+    box-sizing: border-box;
+    width: var(--thumb);
+    height: var(--thumb);
+    border: 3px solid #ffffff;
+    border-radius: 999px;
+    background: var(--primary-deep);
+    box-shadow: 0 0 0 1.5px var(--primary-deep), 0 4px 10px -2px rgb(58 32 21 / 0.35);
+  }
+  .calc-range:focus-visible {
+    outline-offset: 4px;
+    border-radius: 999px;
   }
 
   /* Editorial image card */
@@ -572,8 +642,8 @@
   margin-top: 6cqw;
   padding: 4.4cqw 0;
   border-radius: 2cqw;
-  background: var(--primary);
-  color: var(--primary-foreground);
+  background: var(--action-soft);
+  color: var(--action-foreground);
   font-family: var(--font-mono);
   font-size: 4.3cqw;
   letter-spacing: 0.12em;
@@ -676,7 +746,7 @@
   transform-origin: bottom;
 }
 .showcase-bars i:last-child {
-  background: var(--primary);
+  background: var(--action-soft);
 }
 
 /* Narrow cards (phones): the handset stays centred and a little smaller; the
@@ -815,4 +885,28 @@
   .tour-stage {
     zoom: 0.55;
   }
+}
+
+/* ——— Free-prototype pop-up: a sheet from the bottom on phones, a quiet rise on larger screens ——— */
+@media (prefers-reduced-motion: no-preference) {
+  .prototype-overlay {
+    animation: prototype-fade 0.2s ease-out;
+  }
+  .prototype-sheet {
+    animation: prototype-sheet-up 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @media (min-width: 640px) {
+    .prototype-sheet {
+      animation-name: prototype-rise;
+    }
+  }
+}
+@keyframes prototype-fade {
+  from { opacity: 0; }
+}
+@keyframes prototype-sheet-up {
+  from { transform: translateY(100%); }
+}
+@keyframes prototype-rise {
+  from { opacity: 0; transform: translateY(16px); }
 }

@@ -52,13 +52,14 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
         <BusinessChooser lang={lang} dict={dict.business} />
         <Pains dict={dict.pains} />
         <Calculator lang={lang} dict={dict.calculator} />
-        <Process dict={dict.process} />
+        <Process lang={lang} dict={dict.process} />
         <LatestProject dict={dict.latestProject} />
         <PricingSummary lang={lang} dict={dict.pricingSummary} />
         <About founder={dict.founder} team={dict.team} />
         <Faq dict={dict.faq} />
-        <PrototypeForm lang={lang} dict={dict.prototype} />
+        <PrototypeForm lang={lang} dict={dict.prototype} whatsapp={dict.whatsapp} />
       </main>
+      <div className="azulejo-band" aria-hidden />
       <Footer lang={lang} dict={dict.footer} business={dict.business.labels} />
     </>
   )

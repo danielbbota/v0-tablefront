@@ -12,6 +12,8 @@ import { getDictionary } from "@/lib/i18n/get-dictionary"
 import { ogImageFor, ogLocaleForLocale } from "@/lib/seo"
 import { CurrencyProvider } from "@/lib/currency-context"
 import { organizationSchema } from "@/lib/structured-data"
+import { PrototypePopup } from "@/components/prototype/prototype-popup"
+import { WhatsAppChat } from "@/components/whatsapp/whatsapp-chat"
 import "../globals.css"
 
 // Display serif. DM Serif Display keeps Playfair's high-contrast editorial
@@ -97,6 +99,8 @@ export default async function RootLayout({
     >
       <body className="font-sans antialiased">
         <CurrencyProvider defaultCurrency={defaultCurrencyForLocale[lang]}>{children}</CurrencyProvider>
+        <PrototypePopup lang={lang} dict={dict.prototype} business={dict.business.labels} />
+        <WhatsAppChat dict={dict.whatsapp} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}

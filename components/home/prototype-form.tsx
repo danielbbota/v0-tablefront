@@ -1,46 +1,18 @@
 "use client"
 
-import { useState, type FormEvent } from "react"
-import Link from "next/link"
+import { useState } from "react"
+import { PrototypeFields, PrototypeSuccess } from "@/components/prototype/prototype-fields"
+import { WhatsAppButton, WhatsAppIcon } from "@/components/whatsapp/whatsapp-button"
 import type { Locale } from "@/lib/i18n/config"
 import type { Dictionary } from "@/lib/dictionaries/en"
 
-const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit"
-// Public-by-design Web3Forms key — "Contact Form" (daniel@tablesfront.com).
-const WEB3FORMS_KEY = "071e4b20-394e-4551-9710-01b07e91e7f3"
-
-type Status = "idle" | "sending" | "success" | "error"
-
-export function PrototypeForm({ lang, dict }: { lang: Locale; dict: Dictionary["prototype"] }) {
-  const [status, setStatus] = useState<Status>("idle")
-
-  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault()
-    const form = event.currentTarget
-    const data = new FormData(form)
-
-    if (data.get("botcheck")) return // honeypot
-
-    setStatus("sending")
-    try {
-      const response = await fetch(WEB3FORMS_ENDPOINT, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          access_key: WEB3FORMS_KEY,
-          subject: "Free prototype request — tablesfront.com",
-          from_name: "TableFront website",
-          website_or_name: data.get("website_or_name"),
-          email: data.get("email"),
-          page_language: lang,
-        }),
-      })
-      const result = await response.json()
-      setStatus(result.success ? "success" : "error")
-    } catch {
-      setStatus("error")
-    }
-  }
+/** The homepage's closing section: the same request as the pop-up, in the page. */
+export function PrototypeForm({ lang, dict, whatsapp }: {
+  lang: Locale
+  dict: Dictionary["prototype"]
+  whatsapp: Dictionary["whatsapp"]
+}) {
+  const [sent, setSent] = useState(false)
 
   return (
     <section id="free-prototype" className="scroll-mt-24 bg-surface py-16 md:py-[clamp(3rem,8svh,5rem)]">
@@ -50,63 +22,23 @@ export function PrototypeForm({ lang, dict }: { lang: Locale; dict: Dictionary["
             <p className="eyebrow">{dict.eyebrow}</p>
             <h2 className="mt-5 font-serif text-h2 font-medium text-heading text-balance">{dict.headline}</h2>
             <p className="mt-5 leading-relaxed text-muted-foreground">{dict.sub}</p>
+            <div className="mt-8 border-t border-border pt-6">
+              <p className="font-medium text-heading">{whatsapp.ask}</p>
+              <WhatsAppButton className="mt-3 inline-flex min-h-11 items-center gap-2.5 rounded-full border border-[#0b7a6c] px-5 text-sm font-medium text-[#0b7a6c] transition-colors hover:bg-[#0b7a6c] hover:text-white">
+                <WhatsAppIcon className="h-5 w-5" />
+                {whatsapp.cta}
+              </WhatsAppButton>
+            </div>
           </div>
 
           <div className="flex flex-col justify-center">
-            {status === "success" ? (
-              <div role="status" className="rounded-lg bg-surface p-8 text-center">
+            {sent ? (
+              <div className="rounded-lg bg-surface p-8">
                 <p className="font-serif text-h3 font-medium text-heading">{dict.successTitle}</p>
-                <p className="mt-3 text-muted-foreground">{dict.successBody}</p>
+                <PrototypeSuccess dict={dict} />
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-5">
-                <input type="checkbox" name="botcheck" tabIndex={-1} className="hidden" aria-hidden="true" />
-
-                <div>
-                  <label htmlFor="proto-site" className="font-mono text-label uppercase text-heading">
-                    {dict.siteLabel}
-                  </label>
-                  <input
-                    id="proto-site"
-                    name="website_or_name"
-                    type="text"
-                    required
-                    placeholder={dict.sitePlaceholder}
-                    className="mt-2 w-full rounded-lg border border-border bg-background px-4 py-3 text-foreground placeholder:text-muted-foreground/60 focus:border-brass focus:outline-none"
-                  />
-                </div>
-
-                <div>
-                  <label htmlFor="proto-email" className="font-mono text-label uppercase text-heading">
-                    {dict.emailLabel}
-                  </label>
-                  <input
-                    id="proto-email"
-                    name="email"
-                    type="email"
-                    required
-                    placeholder={dict.emailPlaceholder}
-                    className="mt-2 w-full rounded-lg border border-border bg-background px-4 py-3 text-foreground placeholder:text-muted-foreground/60 focus:border-brass focus:outline-none"
-                  />
-                </div>
-
-                <button type="submit" disabled={status === "sending"} className="btn btn-primary w-full disabled:opacity-60">
-                  {status === "sending" ? dict.sending : dict.submit}
-                </button>
-
-                {status === "error" && (
-                  <p role="alert" className="text-sm text-destructive">
-                    {dict.errorBody}
-                  </p>
-                )}
-
-                <p className="text-xs leading-relaxed text-muted-foreground">
-                  {dict.privacyNote}{" "}
-                  <Link href={`/${lang}/legal`} className="link-brass underline-offset-2">
-                    →
-                  </Link>
-                </p>
-              </form>
+              <PrototypeFields idPrefix="section" lang={lang} dict={dict} onSent={() => setSent(true)} />
             )}
           </div>
         </div>

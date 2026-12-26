@@ -25,6 +25,9 @@ export const defaultCurrencyForLocale: Record<Locale, Currency> = {
 
 export const SITE_URL = "https://www.tablesfront.com"
 
+export const BUSINESS_PHONE = "+41 79 637 91 14"
+/** Daniel's WhatsApp chat; same number as the business phone. */
+export const WHATSAPP_URL = `https://wa.me/${BUSINESS_PHONE.replace(/\D/g, "")}`
 export const CALENDLY_URL = "https://calendly.com/daniel-tablesfront/30min"
 
 export const INSTAGRAM_HANDLE = "@tablesfront"

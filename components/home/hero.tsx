@@ -1,7 +1,8 @@
 import Link from "next/link"
 import type { CSSProperties } from "react"
-import { CALENDLY_URL, type Locale } from "@/lib/i18n/config"
+import type { Locale } from "@/lib/i18n/config"
 import type { Dictionary } from "@/lib/dictionaries/en"
+import { PrototypeButton } from "@/components/prototype/prototype-button"
 import { HeroShowcase } from "@/components/home/hero-showcase"
 
 /**
@@ -12,12 +13,20 @@ import { HeroShowcase } from "@/components/home/hero-showcase"
  * build for on a CSS-only stack, and the showcase cycles the same verticals
  * on the same clock.
  */
-export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary["hero"] }) {
+export function Hero({
+  lang,
+  dict,
+}: {
+  lang: Locale
+  dict: Dictionary["hero"]
+}) {
   const labels = dict.verticals
 
   return (
-    <section className="bg-background">
-      <div className="mx-auto grid max-w-[1280px] items-center gap-10 px-6 pb-16 pt-24 md:min-h-svh md:grid-cols-[3fr_2fr] md:gap-12 md:pb-10 md:pt-24 lg:px-8">
+    <section className="relative bg-background">
+      <div
+        className="mx-auto grid max-w-[1280px] items-center gap-10 px-6 pb-24 pt-24 md:min-h-svh md:grid-cols-[3fr_2fr] md:gap-12 md:pb-20 md:pt-24 lg:px-8"
+      >
         {/* Typographic panel */}
         <div>
           <p className="eyebrow hero-enter-eyebrow">
@@ -44,10 +53,10 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary["hero"] })
           </p>
 
           <div className="hero-enter-cta mt-8 flex flex-wrap items-center gap-3">
-            <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+            <PrototypeButton lang={lang} className="btn btn-primary max-sm:w-full max-sm:!px-4">
               {dict.ctaPrimary}
-            </a>
-            <Link href={`/${lang}#free-prototype`} className="btn btn-outline">
+            </PrototypeButton>
+            <Link href={`/${lang}#work`} className="btn btn-outline">
               {dict.ctaSecondary}
             </Link>
           </div>
@@ -62,6 +71,7 @@ export function Hero({ lang, dict }: { lang: Locale; dict: Dictionary["hero"] })
           <HeroShowcase dict={dict.showcase} />
         </div>
       </div>
+      <div className="azulejo-band absolute inset-x-0 bottom-0" aria-hidden />
     </section>
   )
 }

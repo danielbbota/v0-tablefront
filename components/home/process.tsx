@@ -1,8 +1,9 @@
 import type { CSSProperties } from "react"
-import { CALENDLY_URL } from "@/lib/i18n/config"
+import { PrototypeButton } from "@/components/prototype/prototype-button"
+import type { Locale } from "@/lib/i18n/config"
 import type { Dictionary } from "@/lib/dictionaries/en"
 
-export function Process({ dict }: { dict: Dictionary["process"] }) {
+export function Process({ lang, dict }: { lang: Locale; dict: Dictionary["process"] }) {
   return (
     <section id="how-it-works" className="scroll-mt-24 bg-surface py-16 md:py-[clamp(3rem,8svh,5rem)]">
       <div className="mx-auto max-w-[1280px] px-6 lg:px-8">
@@ -36,9 +37,9 @@ export function Process({ dict }: { dict: Dictionary["process"] }) {
         </ol>
 
         <div className="reveal mt-10 flex justify-center">
-          <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+          <PrototypeButton lang={lang} className="btn btn-primary">
             {dict.cta}
-          </a>
+          </PrototypeButton>
         </div>
       </div>
     </section>

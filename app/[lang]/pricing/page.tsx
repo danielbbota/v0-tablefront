@@ -1,5 +1,4 @@
 import type { Metadata } from "next"
-import Link from "next/link"
 import { notFound } from "next/navigation"
 import { CALENDLY_URL, isLocale, SITE_URL } from "@/lib/i18n/config"
 import { PLATFORM_BUSINESSES } from "@/lib/business"
@@ -8,6 +7,7 @@ import { languageAlternates, openGraphFor } from "@/lib/seo"
 import { Navigation } from "@/components/site/navigation"
 import { Footer } from "@/components/site/footer"
 import { RevealInit } from "@/components/site/reveal-init"
+import { PrototypeButton } from "@/components/prototype/prototype-button"
 import { PricingPlans } from "@/components/home/pricing-plans"
 
 export async function generateMetadata({
@@ -72,15 +72,17 @@ export default async function PricingPage({ params }: { params: Promise<{ lang: 
             <p className="font-serif text-h2 font-medium text-cream">{dict.pricing.exitTitle}</p>
             <p className="mt-2 text-cream/70">{dict.pricing.exitSub}</p>
             <div className="mt-7 flex flex-wrap items-center justify-center gap-4">
-              <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className="btn btn-on-dark">
-                {dict.pricing.exitCall}
-              </a>
-              <Link
-                href={`/${lang}#free-prototype`}
+              <PrototypeButton lang={lang} className="btn btn-on-dark">
+                {dict.pricing.exitPrototype}
+              </PrototypeButton>
+              <a
+                href={CALENDLY_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="btn border border-cream/30 text-cream hover:border-brass hover:text-brass"
               >
-                {dict.pricing.exitPrototype}
-              </Link>
+                {dict.pricing.exitCall}
+              </a>
             </div>
           </div>
 

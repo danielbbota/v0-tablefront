@@ -77,7 +77,7 @@ function DashCard({ title, meta, children }: { title: string; meta: string; chil
 /** Where a reservation came from: 0 direct, 1 Airbnb, 2 Booking.com. */
 const SOURCE_CLASS = [
   "border-brass bg-brass text-espresso",
-  "border-primary bg-primary/15 text-primary-deeper",
+  "border-primary-deep bg-primary-deep/15 text-primary-deeper",
   "border-espresso bg-espresso/85 text-cream",
 ]
 const DAYS = [12, 13, 14, 15, 16, 17, 18]
@@ -174,7 +174,7 @@ const AGENDA: [number, number][][] = [
     [3.5, 1.25],
   ],
 ]
-const PRO_CLASS = ["border-brass bg-brass/90 text-espresso", "border-primary bg-primary/15 text-primary-deeper"]
+const PRO_CLASS = ["border-brass bg-brass/90 text-espresso", "border-primary-deep bg-primary-deep/15 text-primary-deeper"]
 
 export function AppointmentsIllustration({ mock }: { mock: Pages["beauty"]["mock"] }) {
   return (
@@ -271,7 +271,7 @@ export function ClassesIllustration({ mock }: { mock: Pages["classes"]["mock"] }
               </span>
               <span
                 className={`shrink-0 rounded-full border px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-[0.12em] ${
-                  index === 1 ? "border-primary bg-primary/15 text-primary-deeper" : "border-border text-muted-foreground"
+                  index === 1 ? "border-primary-deep bg-primary-deep/15 text-primary-deeper" : "border-border text-muted-foreground"
                 }`}
               >
                 {item.spots}
@@ -299,7 +299,7 @@ export function ClassesIllustration({ mock }: { mock: Pages["classes"]["mock"] }
               {student.tag && (
                 <span
                   className={`shrink-0 rounded-full border px-2 py-0.5 font-mono text-[9px] uppercase tracking-[0.1em] ${
-                    index === 2 ? "border-primary bg-primary/15 text-primary-deeper" : "border-border text-muted-foreground"
+                    index === 2 ? "border-primary-deep bg-primary-deep/15 text-primary-deeper" : "border-border text-muted-foreground"
                   }`}
                 >
                   {student.tag}
@@ -334,7 +334,7 @@ export function ShopIllustration({ mock }: { mock: Pages["shops"]["mock"] }) {
             <div key={product.name}>
               <div
                 className={`grid aspect-square place-items-center rounded-md border border-border ${
-                  index === 0 ? "bg-brass/25" : "bg-primary/10"
+                  index === 0 ? "bg-brass/25" : "bg-primary-deep/10"
                 }`}
               >
                 <Package className="h-7 w-7 text-primary-deep" strokeWidth={1.25} />

@@ -8,6 +8,7 @@ import { BUSINESS_PATH, BUSINESS_PLANS, demoUrls, type BusinessType } from "@/li
 import type { BusinessDict } from "@/lib/dictionaries/business.en"
 import { Navigation } from "@/components/site/navigation"
 import { Footer } from "@/components/site/footer"
+import { Calculator } from "@/components/home/calculator"
 import { RevealInit } from "@/components/site/reveal-init"
 import {
   ExitSection,
@@ -50,7 +51,7 @@ function illustrationFor(type: TemplateBusiness, pages: BusinessDict["pages"]): 
 /**
  * One business, one page, always in the same order: who it is for, what the
  * website does, the platform that comes with it (stays, appointments, classes or
- * the online shop), why direct, how to get it, good to know.
+ * the online shop), why direct, the calculator set to this business, how to get it, good to know.
  */
 export async function BusinessPage({ type, params }: { type: TemplateBusiness; params: Params }) {
   const { lang } = await params
@@ -66,13 +67,15 @@ export async function BusinessPage({ type, params }: { type: TemplateBusiness; p
       <Navigation lang={lang} dict={dict.nav} business={labels} />
       <main className="bg-background">
         <PageHeader
+          lang={lang}
+          business={type}
           eyebrow={t.eyebrow}
           headline1={t.headline1}
           headline2={t.headline2}
           sub={t.sub}
           strip={t.strip}
-          primaryLabel={common.ctaCall}
-          secondary={{ href: `/${lang}#free-prototype`, label: common.ctaPrototype }}
+          primaryLabel={dict.prototype.forBusiness[type]}
+          secondary={{ href: `/${lang}/pricing`, label: common.exitPricing }}
           login={type === "shops" ? undefined : { hint: common.loginHint, cta: common.loginCta }}
           demos={demoLinks(type, lang, dict.business.demos)}
         />
@@ -86,6 +89,7 @@ export async function BusinessPage({ type, params }: { type: TemplateBusiness; p
           illustration={illustrationFor(type, pages)}
         />
         <OwnSection eyebrow={t.own.eyebrow} headline={t.own.headline} points={t.own.points} />
+        <Calculator lang={lang} dict={dict.calculator} business={type} />
         <GetSection
           lang={lang}
           eyebrow={common.getEyebrow}
@@ -99,7 +103,7 @@ export async function BusinessPage({ type, params }: { type: TemplateBusiness; p
           current={type}
           title={t.exitTitle}
           sub={t.exitSub}
-          callLabel={common.exitCall}
+          ctaLabel={common.exitPrototype}
           pricingLabel={common.exitPricing}
           otherTitle={common.otherTitle}
           businessLabels={labels}

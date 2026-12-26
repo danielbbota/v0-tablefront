@@ -3,6 +3,8 @@ import { Wordmark } from "@/components/site/wordmark"
 import Link from "next/link"
 import { Instagram } from "lucide-react"
 import { APP_LOGIN_URL, CALENDLY_URL, INSTAGRAM_HANDLE, INSTAGRAM_URL, type Locale } from "@/lib/i18n/config"
+import { PrototypeButton } from "@/components/prototype/prototype-button"
+import { WhatsAppButton } from "@/components/whatsapp/whatsapp-button"
 import { BUSINESS_PATH, BUSINESS_TYPES, DEMOS_URL, type BusinessType } from "@/lib/business"
 import type { Dictionary } from "@/lib/dictionaries/en"
 
@@ -29,7 +31,7 @@ export function Footer({
 }) {
   return (
     <footer className="border-t border-border bg-surface">
-      <div className="mx-auto max-w-[1280px] px-6 py-16 lg:px-8">
+      <div className="mx-auto max-w-[1280px] px-6 pb-24 pt-16 lg:px-8">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-[2fr_1.4fr_1fr_1fr]">
           <div>
             <Link href={`/${lang}`} aria-label={dict.homeLabel} className="inline-block">
@@ -93,14 +95,17 @@ export function Footer({
 
           <Column title={dict.startTitle}>
             <li>
+              <PrototypeButton lang={lang} className={LINK_CLASS}>
+                {dict.linkPrototype}
+              </PrototypeButton>
+            </li>
+            <li>
+              <WhatsAppButton className={LINK_CLASS}>WhatsApp</WhatsAppButton>
+            </li>
+            <li>
               <a href={CALENDLY_URL} target="_blank" rel="noopener noreferrer" className={LINK_CLASS}>
                 {dict.linkCall}
               </a>
-            </li>
-            <li>
-              <Link href={`/${lang}#free-prototype`} className={LINK_CLASS}>
-                {dict.linkPrototype}
-              </Link>
             </li>
             <li>
               <a href={APP_LOGIN_URL} className={LINK_CLASS}>
