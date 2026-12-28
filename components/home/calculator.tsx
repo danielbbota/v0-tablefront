@@ -354,7 +354,7 @@ export function Calculator({
                         <span className="tabular-nums">({pctLost}%)</span> {dict.explainStep3}
                       </li>
                       <li className="mt-1 border-t border-border pt-3 text-sm leading-relaxed text-foreground/80">
-                        <strong className="font-serif text-subheading font-medium text-primary tabular-nums">
+                        <strong className="font-serif text-subheading font-medium text-primary-deep tabular-nums">
                           {formatPrice(monthlyLeak, currency, lang)}
                         </strong>{" "}
                         {dict.explainStep4}

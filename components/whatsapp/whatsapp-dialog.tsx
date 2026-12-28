@@ -25,7 +25,7 @@ function Chip({
   children: ReactNode
 }) {
   return (
-    <label className="inline-flex min-h-10 cursor-pointer items-center rounded-full border border-border-strong px-3.5 text-sm text-heading transition-colors hover:border-[#0b7a6c] has-checked:border-[#0b7a6c] has-checked:bg-[#0b7a6c] has-checked:text-white has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-[#0b7a6c]">
+    <label className="inline-flex min-h-10 cursor-pointer items-center rounded-full border border-border-strong px-3.5 text-sm text-heading transition-colors hover:border-(--action) has-checked:border-(--action) has-checked:bg-(--action) has-checked:text-white has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-(--action)">
       <input type={type} name={name} checked={checked} onChange={onChange} className="sr-only" />
       {children}
     </label>
@@ -87,7 +87,7 @@ export function WhatsAppDialog({
           }}
           className="prototype-sheet fixed inset-x-0 bottom-0 z-[60] max-h-[92dvh] overflow-y-auto rounded-t-2xl bg-background sm:inset-0 sm:m-auto sm:h-fit sm:w-full sm:max-w-lg sm:rounded-lg"
         >
-          <div className="flex items-center gap-3 bg-[#0b7a6c] py-4 pl-6 pr-4 text-white">
+          <div className="flex items-center gap-3 bg-(--action) py-4 pl-6 pr-4 text-white">
             <WhatsAppIcon className="h-8 w-8 shrink-0" />
             <div className="min-w-0 flex-1">
               <Dialog.Title ref={title} tabIndex={-1} className="font-serif text-h3 leading-tight focus:outline-none">
@@ -161,7 +161,7 @@ export function WhatsAppDialog({
               <p className="text-xs text-muted-foreground">{dict.previewLabel}</p>
               <p
                 data-message
-                className="ml-6 mt-2 break-words rounded-lg rounded-tr-none bg-[#d9f5d0] px-3.5 py-2.5 text-[0.9375rem] leading-relaxed text-[#14231f]"
+                className="ml-6 mt-2 break-words rounded-lg rounded-tr-none bg-[#FBE0CF] px-3.5 py-2.5 text-[0.9375rem] leading-relaxed text-heading"
               >
                 {message}
               </p>
@@ -174,7 +174,7 @@ export function WhatsAppDialog({
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => onOpenChange(false)}
-                className="btn w-full gap-2.5 bg-[#0b7a6c] text-white hover:bg-[#08655a]"
+                className="btn w-full gap-2.5 bg-(--action) text-white hover:bg-(--action-hover)"
               >
                 <WhatsAppIcon className="h-5 w-5" />
                 {dict.send}

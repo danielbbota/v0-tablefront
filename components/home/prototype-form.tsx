@@ -24,7 +24,7 @@ export function PrototypeForm({ lang, dict, whatsapp }: {
             <p className="mt-5 leading-relaxed text-muted-foreground">{dict.sub}</p>
             <div className="mt-8 border-t border-border pt-6">
               <p className="font-medium text-heading">{whatsapp.ask}</p>
-              <WhatsAppButton className="mt-3 inline-flex min-h-11 items-center gap-2.5 rounded-full border border-[#0b7a6c] px-5 text-sm font-medium text-[#0b7a6c] transition-colors hover:bg-[#0b7a6c] hover:text-white">
+              <WhatsAppButton className="mt-3 inline-flex min-h-11 items-center gap-2.5 rounded-full border border-primary-deep px-5 text-sm font-medium text-primary-deep transition-colors hover:bg-primary-deep hover:text-white">
                 <WhatsAppIcon className="h-5 w-5" />
                 {whatsapp.cta}
               </WhatsAppButton>
