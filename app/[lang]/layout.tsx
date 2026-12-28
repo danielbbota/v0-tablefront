@@ -59,9 +59,9 @@ export async function generateMetadata({
     description: dict.meta.home.description,
     icons: {
       icon: [
-        { url: "/icon-light-32x32.png", media: "(prefers-color-scheme: light)" },
-        { url: "/icon-dark-32x32.png", media: "(prefers-color-scheme: dark)" },
-        { url: "/icon.svg", type: "image/svg+xml" },
+        { url: "/favicon.ico", sizes: "48x48" },
+        { url: "/icon.svg", type: "image/svg+xml", sizes: "any" },
+        { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
       ],
       apple: "/apple-icon.png",
     },
