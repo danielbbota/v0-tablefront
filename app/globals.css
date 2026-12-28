@@ -5,46 +5,46 @@
 
 :root {
   /* ——— TableFront editorial light system ———
-     Ivory canvas, turquoise action, terracotta headline accents, ochre detail. */
-  --background: #FDF9EF;        /* ivory canvas */
-  --surface: #F6EFDF;           /* raised / alternating sections, cards */
-  --espresso: #3A2015;          /* rare contrast panel */
-  --foreground: #2E211A;        /* primary text */
-  --heading: #3A2015;           /* espresso-leaning headings */
-  --muted-foreground: #705846;  /* supporting text — AA on cream */
+     Cream canvas, espresso contrast, terracotta action, brass detail. */
+  --background: #F5EFE0;        /* cream canvas */
+  --surface: #EDE8DC;           /* raised / alternating sections, cards */
+  --espresso: #1A1208;          /* rare contrast panel */
+  --foreground: #1E1E1E;        /* primary text */
+  --heading: #241808;           /* espresso-leaning headings */
+  --muted-foreground: #6B5F4B;  /* supporting text — AA on cream */
 
-  /* Accents — terracotta for large headline words, deep turquoise for labels, links and icons. */
-  --primary: #B9552B;
-  --primary-deep: #00707A;
-  --primary-deeper: #00575F;
-  --primary-foreground: #FFFFFF;
+  /* Accents — terracotta for large headline words, the deep variant for labels, links and icons. */
+  --primary: #D4541C;
+  --primary-deep: #B34012;
+  --primary-deeper: #963410;
+  --primary-foreground: #F5EFE0;
 
-  /* Detail — ochre. Borders, underlines, active states only. Never small text on ivory. */
-  --brass: #DD9348;
+  /* Detail — brass. Borders, underlines, active states only. Never small text on cream. */
+  --brass: #C9954A;
 
-  --border: #ECE3D0;
-  --border-strong: #D2C5AB;
+  --border: #DDD3BE;
+  --border-strong: #C9BCA0;
 
   /* shadcn/ui compatibility tokens */
-  --card: #F6EFDF;
-  --card-foreground: #2E211A;
-  --popover: #FDF9EF;
-  --popover-foreground: #2E211A;
-  --secondary: #DD9348;
-  --secondary-foreground: #3A2015;
-  --muted: #F6EFDF;
-  --accent: #DD9348;
-  --accent-foreground: #3A2015;
+  --card: #EDE8DC;
+  --card-foreground: #1E1E1E;
+  --popover: #F5EFE0;
+  --popover-foreground: #1E1E1E;
+  --secondary: #C9954A;
+  --secondary-foreground: #1A1208;
+  --muted: #EDE8DC;
+  --accent: #C9954A;
+  --accent-foreground: #1A1208;
   --destructive: oklch(0.45 0.2 27);
-  --destructive-foreground: #FDF9EF;
-  --input: #F6EFDF;
-  --ring: #00707A;
+  --destructive-foreground: #F5EFE0;
+  --input: #EDE8DC;
+  --ring: #C9954A;
 
-  /* Button fill — bright turquoise under a dark label. Fill only: never small text on ivory. */
-  --action: #14B8B8;
-  --action-hover: #0FA3A3;
-  --action-foreground: #2B160D;
-  --action-soft: #14B8B8; /* fills inside the hero showcase */
+  /* Button fill — vivid terracotta under a white label. */
+  --action: #C04614;
+  --action-hover: #A83A0E;
+  --action-foreground: #FFFFFF;
+  --action-soft: #D4541C; /* fills inside the hero showcase */
 
   --radius: 0.75rem; /* 12px — cards & images. Buttons/pills are fully rounded. */
 }
@@ -59,7 +59,7 @@
   --color-espresso: var(--espresso);
   --color-foreground: var(--foreground);
   --color-heading: var(--heading);
-  --color-cream: #FDF9EF;
+  --color-cream: #F5EFE0;
   --color-card: var(--card);
   --color-card-foreground: var(--card-foreground);
   --color-popover: var(--popover);
@@ -155,7 +155,7 @@
     color: var(--primary-deep);
   }
 
-  /* Pill buttons — turquoise action, single-accent discipline */
+  /* Pill buttons — terracotta action, single-accent discipline */
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-full text-center font-mono uppercase;
     font-size: 0.8125rem;
@@ -249,7 +249,7 @@
     border: 3px solid #ffffff;
     border-radius: 999px;
     background: var(--primary-deep);
-    box-shadow: 0 0 0 1.5px var(--primary-deep), 0 4px 10px -2px rgb(58 32 21 / 0.35);
+    box-shadow: 0 0 0 1.5px var(--primary-deep), 0 4px 10px -2px rgb(26 18 8 / 0.35);
   }
   .calc-range::-moz-range-thumb {
     box-sizing: border-box;
@@ -258,7 +258,7 @@
     border: 3px solid #ffffff;
     border-radius: 999px;
     background: var(--primary-deep);
-    box-shadow: 0 0 0 1.5px var(--primary-deep), 0 4px 10px -2px rgb(58 32 21 / 0.35);
+    box-shadow: 0 0 0 1.5px var(--primary-deep), 0 4px 10px -2px rgb(26 18 8 / 0.35);
   }
   .calc-range:focus-visible {
     outline-offset: 4px;

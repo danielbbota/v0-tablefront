@@ -31,7 +31,7 @@ export function WhatsAppChat({ dict }: { dict: Dictionary["whatsapp"] }) {
     <>
       <WhatsAppButton
         label={dict.title}
-        className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full border-2 border-white bg-[#0b7a6c] text-white shadow-lg transition-transform hover:scale-105 motion-reduce:transition-none md:bottom-6 md:right-6"
+        className="fixed bottom-[max(1rem,env(safe-area-inset-bottom))] right-4 z-40 inline-flex h-14 w-14 items-center justify-center rounded-full border-2 border-white bg-(--action) text-white shadow-lg transition-transform hover:scale-105 motion-reduce:transition-none md:bottom-6 md:right-6"
       >
         <WhatsAppIcon className="h-7 w-7" />
       </WhatsAppButton>
