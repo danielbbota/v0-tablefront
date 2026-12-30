@@ -13,6 +13,7 @@ import { ogImageFor, ogLocaleForLocale } from "@/lib/seo"
 import { CurrencyProvider } from "@/lib/currency-context"
 import { organizationSchema } from "@/lib/structured-data"
 import { PrototypePopup } from "@/components/prototype/prototype-popup"
+import { ChatWidget } from "@/components/chat/chat-widget"
 import { WhatsAppChat } from "@/components/whatsapp/whatsapp-chat"
 import "../globals.css"
 
@@ -100,6 +101,7 @@ export default async function RootLayout({
       <body className="font-sans antialiased">
         <CurrencyProvider defaultCurrency={defaultCurrencyForLocale[lang]}>{children}</CurrencyProvider>
         <PrototypePopup lang={lang} dict={dict.prototype} business={dict.business.labels} />
+        <ChatWidget lang={lang} dict={dict.chat} />
         <WhatsAppChat dict={dict.whatsapp} />
         <script
           type="application/ld+json"

@@ -455,6 +455,25 @@ const de: Dictionary = {
     },
   },
 
+  chat: {
+    open: "Mit unserem Assistenten chatten",
+    title: "TableFront-Assistent",
+    sub: "KI-Assistent · antwortet in Sekunden",
+    notice: "Sie sprechen mit einem KI-Assistenten. Wir speichern das Gespräch 90 Tage lang, um zu antworten und den Service zu verbessern.",
+    privacyLink: "Datenschutzerklärung",
+    greeting: "Hallo! Fragen Sie mich alles zu Webseiten, Buchungen oder Preisen. Was für ein Geschäft führen Sie?",
+    inputLabel: "Ihre Nachricht",
+    placeholder: "Schreiben Sie Ihre Frage…",
+    send: "Senden",
+    thinking: "Der Assistent schreibt…",
+    you: "Sie",
+    assistant: "Assistent",
+    error: "Ich konnte gerade nicht antworten. Bitte versuchen Sie es erneut oder schreiben Sie Daniel auf WhatsApp.",
+    limit: "Dieses Gespräch hat für heute sein Limit erreicht. Daniel hilft Ihnen gern auf WhatsApp weiter.",
+    whatsapp: "Mit Daniel auf WhatsApp sprechen",
+    dismiss: "Schliessen",
+  },
+
   prototype: {
     eyebrow: "Gratis-Prototyp",
     headline: "Sehen Sie Ihre neue Webseite, bevor Sie etwas ausgeben.",
@@ -800,6 +819,10 @@ const de: Dictionary = {
       {
         h: "Welche Daten wir erheben",
         p: "Wenn Sie ein Formular auf dieser Seite absenden (Gratis-Prototyp oder Projekt-Intake), erhalten wir die von Ihnen eingegebenen Angaben — etwa Ihren Namen, Ihre Telefonnummer oder E-Mail-Adresse, Ihre Website-Adresse und die bereitgestellten Inhalte sowie Ihre Berechnung aus dem Rechner, falls Sie sie mitsenden. Übermittlungen erfolgen über Web3Forms, einen Formular-Zustelldienst, und werden ausschliesslich zur Beantwortung Ihrer Anfrage verwendet. Wenn Sie uns über WhatsApp schreiben, läuft das Gespräch über den Dienst von WhatsApp (Meta), und es gilt auch deren Datenschutzerklärung.",
+      },
+      {
+        h: "Chat-Assistent",
+        p: "Der Chat-Assistent auf dieser Seite ist ein System mit künstlicher Intelligenz, keine Person. Wir speichern das Datum, die Sprache, die Seite, auf der das Gespräch begonnen hat, die ausgetauschten Nachrichten und, falls Sie sie angeben, die Art und den Namen Ihres Geschäfts sowie Ihre E-Mail-Adresse. Wir verwenden diese Daten, um Ihnen zu antworten, Ihre Anfrage weiterzuverfolgen und den Service zu verbessern. Ihre IP-Adresse speichern wir nicht zusammen mit dem Gespräch. Die Gespräche liegen in einer Datenbank in der Europäischen Union (Neon, Frankfurt) und werden nach 90 Tagen automatisch gelöscht. Ihre Nachrichten werden von Anthropic (USA) verarbeitet, um die Antworten zu erzeugen, und wenn Sie Ihre E-Mail-Adresse hinterlassen, wird uns das Gespräch über Resend (USA) per E-Mail zugestellt. Sie können jederzeit Auskunft über Ihr Gespräch oder dessen Löschung verlangen: schreiben Sie an daniel@tablesfront.com.",
       },
       {
         h: "Analytics",

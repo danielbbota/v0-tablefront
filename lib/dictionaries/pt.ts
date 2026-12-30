@@ -455,6 +455,25 @@ const pt: Dictionary = {
     },
   },
 
+  chat: {
+    open: "Falar com o nosso assistente",
+    title: "Assistente TableFront",
+    sub: "Assistente de IA · responde em segundos",
+    notice: "Está a falar com um assistente de IA. Guardamos a conversa durante 90 dias para responder e melhorar o serviço.",
+    privacyLink: "Política de privacidade",
+    greeting: "Olá! Pergunte-me o que quiser sobre websites, reservas ou preços. Que tipo de negócio tem?",
+    inputLabel: "A sua mensagem",
+    placeholder: "Escreva a sua pergunta…",
+    send: "Enviar",
+    thinking: "O assistente está a escrever…",
+    you: "Você",
+    assistant: "Assistente",
+    error: "Não consegui responder agora. Tente outra vez ou escreva ao Daniel pelo WhatsApp.",
+    limit: "Esta conversa chegou ao limite por hoje. O Daniel pode continuar consigo pelo WhatsApp.",
+    whatsapp: "Falar com o Daniel no WhatsApp",
+    dismiss: "Fechar",
+  },
+
   prototype: {
     eyebrow: "Protótipo grátis",
     headline: "Veja o seu novo website antes de gastar o que quer que seja.",
@@ -800,6 +819,10 @@ const pt: Dictionary = {
       {
         h: "Que dados recolhemos",
         p: "Quando submete um formulário neste site (pedido de protótipo gratuito ou formulário de projeto), recebemos os dados que introduz — como o seu nome, o seu telefone ou endereço de email, o endereço do seu website e os conteúdos fornecidos, bem como as contas que fez na calculadora, se escolher enviá-las. As submissões são entregues na nossa caixa de correio através do Web3Forms, um serviço de entrega de formulários, e são usadas exclusivamente para responder ao seu pedido. Se nos escrever pelo WhatsApp, a conversa passa pelo serviço do WhatsApp (Meta) e aplica-se também a política de privacidade deles.",
+      },
+      {
+        h: "Assistente de chat",
+        p: "O assistente de chat deste site é um sistema de inteligência artificial, não uma pessoa. Guardamos a data, a língua, a página onde a conversa começou, as mensagens trocadas e, se os indicar, o tipo e o nome do seu negócio e o seu email. Usamos estes dados para lhe responder, dar seguimento ao seu pedido e melhorar o serviço. Não guardamos o seu endereço IP junto da conversa. As conversas ficam numa base de dados na União Europeia (Neon, Frankfurt) e são apagadas automaticamente ao fim de 90 dias. As mensagens são processadas pela Anthropic (Estados Unidos) para gerar as respostas e, se deixar o seu email, a conversa é-nos enviada por email através do Resend (Estados Unidos). Pode pedir o acesso ou o apagamento da sua conversa a qualquer momento, escrevendo para daniel@tablesfront.com.",
       },
       {
         h: "Analytics",

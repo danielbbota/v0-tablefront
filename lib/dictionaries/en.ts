@@ -455,6 +455,25 @@ const en = {
     },
   },
 
+  chat: {
+    open: "Chat with our assistant",
+    title: "TableFront assistant",
+    sub: "AI assistant · answers in seconds",
+    notice: "You are talking to an AI assistant. We keep the conversation for 90 days to reply and improve the service.",
+    privacyLink: "Privacy policy",
+    greeting: "Hi! Ask me anything about websites, bookings or prices. What kind of business do you run?",
+    inputLabel: "Your message",
+    placeholder: "Write your question…",
+    send: "Send",
+    thinking: "The assistant is writing…",
+    you: "You",
+    assistant: "Assistant",
+    error: "I could not answer just now. Please try again, or write to Daniel on WhatsApp.",
+    limit: "This conversation has reached its limit for today. Daniel can carry on with you on WhatsApp.",
+    whatsapp: "Talk to Daniel on WhatsApp",
+    dismiss: "Close",
+  },
+
   prototype: {
     eyebrow: "Free prototype",
     headline: "See your new website before you spend anything.",
@@ -796,6 +815,10 @@ const en = {
       {
         h: "What data we collect",
         p: "When you submit a form on this site (free prototype request or project intake), we receive the details you enter — such as your name, your phone number or email address, your website address and the content you provide, plus your calculator numbers if you choose to send them. Submissions are delivered to our inbox via Web3Forms, a form delivery service, and are used solely to respond to your request. If you write to us on WhatsApp, the conversation runs through WhatsApp's (Meta) service and their privacy policy applies too.",
+      },
+      {
+        h: "Chat assistant",
+        p: "The chat assistant on this site is an artificial intelligence system, not a person. We store the date, the language, the page where the conversation started, the messages exchanged and, if you give them, the type and name of your business and your email address. We use this to answer you, follow up on your request and improve the service. We do not store your IP address with the conversation. Conversations are kept in a database in the European Union (Neon, Frankfurt) and are deleted automatically after 90 days. Your messages are processed by Anthropic (United States) to generate the answers and, if you leave your email address, the conversation is sent to our inbox through Resend (United States). You can ask to see or delete your conversation at any time by writing to daniel@tablesfront.com.",
       },
       {
         h: "Analytics",
